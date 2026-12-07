@@ -1,0 +1,903 @@
+round_id,startup_name,industry,sub_vertical,city,funding_date,funding_year,investment_type,amount_usd,investors_raw,remarks,amount_mn
+1,QuantaMed.com,Healthcare,Diagnostics,New Delhi,2015-01-08,2015,Angel,130000.0,"Venture Catalysts, Y Combinator, indian angel network",,0.13
+2,LotusSocial,Consumer Internet,Ride Hailing,Pune,2015-01-10,2015,Series A,,"Sequoia Capital, Nexus Venture Partners",,
+3,PixelFin,FinTech,Online Lending,New Delhi,2015-01-11,2015,Seed,,"Mumbai Angels, blume ventures and Y Combinator",Follow on funding,
+4,VayuChat,Unknown,Content Platform,Gurugram,2015-01-25,2015,Series A,12000000.0,IDG Ventures India; Accel Partners ; Nexus Venture Partners; Kalaari,,12.0
+5,KaveriBite,food & beverage,,Bengaluru,2015-01-27,2015,Seed,490000.0,"Y Combinator, Kalaari",,0.49
+6,vayuconnect,Consumer Internet,Classifieds,Mumbai,2015-01-27,2015,Series A,4100000.0,Undisclosed Investor,,4.1
+7,FUSIONSOCIAL,Consumer Internet,Ride Hailing,Unknown,2015-01-29,2015,Series A,17000000.0,"Accel Partners India, Sequoia",,17.0
+8,WaveHealth,Healthcare,Fitness,Mumbai,2015-02-05,2015,Seed,540000.0,Indian Angel Network,,0.54
+9,KaveriMove,Logistics,Last Mile Delivery,Noida,2015-02-06,2015,Angel,59000.0,Mumbai Angels,,0.059
+10,VedaStack,SaaS,Marketing Automation,Mumbai,2015-02-06,2015,Seed,,"Nexus Venture Partners, Venture Catalysts, Matrix Partners India",,
+11,DevaPay,FinTech,,New Delhi,2015-02-10,2015,Series A,,sequoia capital; Lightspeed Venture Partners,,
+12,\xc2\xa0WaveLabs,Technology,,Pune,2015-02-11,2015,Angel,,"YCombinator, Indian Angel Network , Venture Catalysts , AngelList India",,
+13,OrbitSpace,Real Estate,Co-working,Pune,2015-02-14,2015,Seed,1200000.0,Indian Angel Network,,1.2
+14,GatiDesk Pvt Ltd,SaaS,Dev Tools,Pune,2015-02-17,2015,Series A,9000000.0,Info Edge Ventures; sequoia capital; Accel Partners,,9.0
+15,HarmonyHarvest,Agri-tech,Precision Farming,Bengaluru,2015-02-17,2015,Seed,,"AngelList India, Indian Angel Network and Nexus Venture Partners",,
+16,UrbanMed,Unknown,Telemedicine,Gurugram,2015-02-22,2015,Seed,,"Nexus Venture Partners , Blume Ventures",,
+17,VistaConnect.com,Consumer Internet,,Bengaluru,2015-02-22,2015,Seed,810000.0,Y Combinator,,0.81
+18,HexaTech,Technology,Artificial Intelligence,Mumbai,2015-02-24,2015,Angel,600000.0,Kalaari Capital,,0.6
+19,rupeelabs,Technology,Artificial Intelligence,Mumbai,2015-02-27,2015,Seed,620000.0,"IAN, Accel Partners, Kalaari Capital , Lightspeed Venture Partners",,0.62
+20,HexaCure,Healthcare,,Pune,2015-03-03,2015,Series A,11000000.0,Blume Venture,,11.0
+21,LumiBazaar,E-Commerce,Grocery Delivery,Mumbai,2015-03-06,2015,Seed,1700000.0,Lightspeed Ventures and Indian Angel Network,,1.7
+22,IkonLearn,EdTech,K-12 Learning,Mumbai,2015-03-10,2015,Seed,590000.0,indian angel network,,0.59
+23,IkonBazaar,E-Commerce,Furniture E-Commerce,Bengaluru,2015-03-11,2015,Seed,2300000.0,Indian Angel Network,,2.3
+24,UdaanShop,E-Commerce,Online Marketplace,New Delhi,2015-04-08,2015,Series A,7900000.0,"Sequoia Capital India, Info Edge Ventures, Matrix Partners India",,7.9
+25,VedaCloud,SaaS,CRM Software,New Delhi,2015-04-19,2015,Seed,1100000.0,Indian Angel Network,,1.1
+26,KiraCash,Financial Technology,Wealth Management,Pune,2015-04-20,2015,Angel,690000.0,Blume Venture,,0.69
+27,FusionDesk.com,SaaS,Dev Tools,Mumbai,2015-04-25,2015,Seed,1200000.0,"Y Combinator, Kalaari Capital",,1.2
+28,KaveriArena,Unknown,eSports,Bengaluru,2015-04-26,2015,Seed,1100000.0,"Blume Ventures, Indian Angel Network",,1.1
+29,KaveriClass,EdTech,Skill Development,New Delhi,2015-04-28,2015,Angel,42000.0,"Indian Angel Network (IAN), 500 Startups",,0.042
+30,RupeeChat,Consumer Internet,Social Network,Bengaluru,2015-04-28,2015,Series A,4600000.0,"Accel Partners India, blume ventures, Nexus Ventures Partners",,4.6
+31,VayuBuzz Pvt Ltd,Consumer Internet,Content Platform,Gurugram,2015-04-28,2015,Angel,260000.0,Indian Angel Network; Venture Catalysts; Y Combinator,,0.26
+32,VayuBuzz Pvt Ltd,Consumer Internet,Content Platform,Gurugram,2015-04-28,2015,Angel,260000.0,Indian Angel Network; Venture Catalysts; Y Combinator,,0.26
+33,MeruTiffin,Food & Beverage,Restaurant Tech,Gurugram,2015-05-02,2015,Series A,4700000.0,"Accel Partners, Info Edge Ventures and Sequoia Capital",,4.7
+34,vayucart,E-Commerce,,Kolkata,2015-05-02,2015,Angel,100000.0,"AngelList India , Y Combinator",,0.1
+35,EmberDesk,SaaS,Dev Tools,Mumbai,2015-05-05,2015,Series A,5900000.0,Blume Venture,,5.9
+36,udaanlearn,EdTech,,Gurugram,2015-05-15,2015,Seed,1700000.0,Mumbai Angels; AngelList India; Nexus Venture Partners; 500 Startups,,1.7
+37,LotusTrip,Travel Tech,Online Travel Agency,Bengaluru,2015-05-17,2015,Seed,2200000.0,"YCombinator,Indian Angel Network",,2.2
+38,ChakraWallet,FinTech,Wealth Management,Bengaluru,2015-05-19,2015,Seed,,"Kalaari Capital, Indian Angel Network",,
+39,BlipCure,Healthcare,Fitness,Mumbai,2015-05-25,2015,Series A,,"Matrix Partners India, Helion Venture Partners",Bridge round,
+40,OptiLearn,EdTech,Skill Development,Gurugram,2015-05-27,2015,Seed,360000.0,"Chiratae Ventures , Y Combinator",,0.36
+41,INDUSWALLET,FinTech,Digital Payments,Bengaluru,2015-05-28,2015,Seed,2100000.0,Mumbai Angels,,2.1
+42,LotusGuru,Unknown,Skill Development,Bengaluru,2015-05-31,2015,Seed,370000.0,Indian Angel Network,,0.37
+43,HexaWallet,FinTech,,New Delhi,2015-06-01,2015,Angel,360000.0,Undisclosed Investors,,0.36
+44,EmberStack,SaaS,Dev Tools,Unknown,2015-06-03,2015,Seed,1200000.0,Chiratae Ventures,,1.2
+45,FusionScholar,EdTech,Online Tutoring,Noida,2015-06-03,2015,Angel,290000.0,"Venture Catalysts, IAN",,0.29
+46,optibite,Food and Beverage,Packaged Foods,Bengaluru,2015-06-17,2015,Series A,9400000.0,"Accel Partners, Matrix Partners India, Sequoia Capital, Elevation",Follow on funding,9.4
+47,QuantaSoft,Technology,Analytics,Mumbai,2015-06-24,2015,Seed,830000.0,"Y Combinator ,Mumbai Angels ,Chiratae Ventures",,0.83
+48,rupeeguru,EdTech,Skill Development,Mumbai,2015-06-24,2015,Seed,2000000.0,venture catalysts,Existing investors participated,2.0
+49,TrekVoyage,Travel,Bus Ticketing,Gurugram,2015-06-26,2015,Seed,990000.0,500 Startups,,0.99
+50,IkonCare,Healthcare,,Unknown,2015-06-29,2015,Angel,100000.0,Indian Angel Network & Venture Catalysts,,0.1
+51,MangoPay,FinTech,Digital Payments,Unknown,2015-07-04,2015,Series A,8700000.0,"Accel Partners, Helion Venture Partners and Info Edge India",,8.7
+52,MeruMed,Healthcare,Diagnostics,Bengaluru,2015-07-06,2015,Series A,2600000.0,,,2.6
+53,BlipConnect,Consumer Internet,Ride Hailing,Mumbai,2015-07-20,2015,Seed,,Undisclosed Investors,,
+54,OrbitWallet Pvt Ltd,FinTech,Digital Payments,Bengaluru,2015-07-26,2015,Angel,460000.0,mumbai angels,,0.46
+55,embership,Logistics,Last Mile Delivery,Gurugram,2015-07-26,2015,Seed,1300000.0,Indian Angel Network,,1.3
+56,ChakraChat,Consumer Internet,Ride Hailing,New Delhi,2015-07-30,2015,Angel,130000.0,Venture Catalysts,,0.13
+57,gatibuzz,Consumer Internet,Content Platform,Mumbai,2015-07-31,2015,Series A,3900000.0,"Nexus Ventures Partners, Accel, Info Edge Ventures",,3.9
+58,HexaLabs,Technology,IoT,Gurugram,2015-08-07,2015,Seed,340000.0,Indian Angel Network,,0.34
+59,DevaMove,Logistics,Warehousing,Gurugram,2015-08-09,2015,Seed,480000.0,500startups,,0.48
+60,KiraTech,Technology,,Mumbai,2015-08-10,2015,Angel,120000.0,"Chiratae Ventures , Y Combinator",,0.12
+61,KaveriTrans,Logistics,Warehousing,Mumbai,2015-08-11,2015,Seed,780000.0,Mumbai Angels,,0.78
+62,MangoShop,E-Commerce,Fashion E-Commerce,Unknown,2015-08-19,2015,Seed,2800000.0,Indian Angel Network,,2.8
+63,BANYANTIFFIN,Food & Beverage,Cloud Kitchen,Gurugram,2015-08-25,2015,Series A,11000000.0,"Nexus Venture Partners, accel partners",,11.0
+64,PixelAI,Technology,Artificial Intelligence,Bengaluru,2015-08-27,2015,Seed,780000.0,"Blume Venture,Mumbai Angels,Indian Angel Network (IAN)",,0.78
+65,ChakraShop Pvt Ltd,E-Commerce,Furniture E-Commerce,Bengaluru,2015-09-04,2015,Seed,,Undisclosed Investors,,
+66,MeruCart,E-Commerce,Furniture E-Commerce,Chennai,2015-09-05,2015,Series A,11000000.0,Helion Venture Partners,,11.0
+67,UrbanMed,Healthcare,Telemedicine,Gurugram,2015-09-12,2015,Series A,6200000.0,blume ventures,,6.2
+68,FusionAI,Technology,IoT,Ahmedabad,2015-09-14,2015,Seed,440000.0,"Y Combinator, 500startups",,0.44
+69,AaravHealth,Healthcare,Fitness,Pune,2015-09-19,2015,Seed,780000.0,Indian Angel Network,,0.78
+70,BanyanMove,Logistics & Supply Chain,Warehousing,Pune,2015-09-21,2015,Seed,1400000.0,"500 Startups India, Y Combinator, venture catalysts",,1.4
+71,VayuGuru,EdTech,K-12 Learning,Bengaluru,2015-09-24,2015,Angel,250000.0,indian angel network,,0.25
+72,EmberHaul,Logistics,Fleet Management,New Delhi,2015-09-26,2015,Seed,1200000.0,Mumbai Angels,,1.2
+73,OrbitTrip,Travel,Hotel Booking,Bengaluru,2015-09-30,2015,Seed,2400000.0,"Matrix Partners,Indian Angel Network (IAN),Mumbai Angels",,2.4
+74,BharatLearn,EdTech,Online Tutoring,Hyderabad,2015-10-01,2015,Angel,,"500 Startups , Indian Angel Network",,
+75,MangoKart,E-Commerce,Furniture E-Commerce,Bengaluru,2015-10-21,2015,Seed,1800000.0,angellist india,,1.8
+76,OptiCash,FinTech,,Bengaluru,2015-11-02,2015,Angel,200000.0,"Blume Ventures,YCombinator,Venture Catalysts",,0.2
+77,PixelGuru,Unknown,K-12 Learning,Pune,2015-11-04,2015,Seed,1000000.0,"Kalaari, Lightspeed Venture Partners, Sequoia",,1.0
+78,RupeeEats,food & beverage,Restaurant Tech,Bengaluru,2015-11-07,2015,Angel,480000.0,"Mumbai Angels , Indian Angel Network, Kalaari Capital",,0.48
+79,aaravcart,E-Commerce,,New Delhi,2015-11-13,2015,Angel,,Chiratae Ventures,,
+80,EchoChat.com,Consumer Internet,Content Platform,New Delhi,2015-11-15,2015,Seed,720000.0,YCombinator; Nexus Ventures Partners; Venture Catalysts,,0.72
+81,LumiAI,Technology,Artificial Intelligence,New Delhi,2015-11-21,2015,Angel,180000.0,Chiratae Ventures,,0.18
+82,swiftship,Logistics,Last Mile Delivery,Gurugram,2015-11-24,2015,Series A,2600000.0,"Chiratae Ventures, Elevation, matrix partners india",,2.6
+83,SaathPlay.com,Gaming,eSports,Mumbai,2015-11-28,2015,Angel,150000.0,Y-Combinator,Bridge round,0.15
+84,VistaConnect Pvt Ltd,Unknown,Content Platform,Bengaluru,2015-11-29,2015,Series A,,Nexus Venture Partners,,
+85,EchoCart,Unknown,Fashion E-Commerce,Gurugram,2015-12-03,2015,Series A,5700000.0,"Accel Partners, Helion Venture Partners",,5.7
+86,\xc2\xa0GatiMed,Healthcare,Telemedicine,Bengaluru,2015-12-05,2015,Seed,,,,
+87,MeruTiffin,FoodTech,,Gurugram,2015-12-08,2015,Series B,20000000.0,"Accel Partners, Chiratae Ventures, sequoia capital",,20.0
+88,FusionChat,Consumer Internet,Classifieds,Gurugram,2015-12-09,2015,Series A,13000000.0,Info Edge Ventures and Accel Partners,,13.0
+89,DevaSocial,Consumer Internet,Content Platform,Bengaluru,2015-12-11,2015,Series A,2500000.0,Lightspeed Venture Partners,,2.5
+90,HarmonyHarvest,Agritech,Precision Farming,Bengaluru,2015-12-14,2015,Series A,4600000.0,"Info Edge Ventures , Lightspeed Venture Partners , Nexus Venture Partners",,4.6
+91,LumiGuru,EdTech,,Bengaluru,2015-12-22,2015,Series A,6700000.0,,,6.7
+92,LumiGuru,EdTech,,Bengaluru,2015-12-22,2015,Series A,6700000.0,,,6.7
+93,VistaShip,Logistics,Fleet Management,Bengaluru,2015-12-24,2015,Seed,470000.0,Y Combinator,,0.47
+94,VistaFarm,Agritech,Precision Farming,Ahmedabad,2015-12-29,2015,Seed,370000.0,"Venture Catalysts ,Accel Partners,500 startups",,0.37
+95,FusionMart,E-Commerce,Furniture E-Commerce,Bengaluru,2015-12-31,2015,Series A,6200000.0,blume ventures; Info Edge Ventures; Nexus Venture Partners,,6.2
+96,QuantaConnect,Consumer Internet,Social Network,Hyderabad,2016-01-03,2016,Series A,4000000.0,"Elevation, Accel Partners India",,4.0
+97,DevaScholar,EdTech,Online Tutoring,Mumbai,2016-01-05,2016,Angel,53000.0,,,0.053
+98,DevaScholar,EdTech,Online Tutoring,Mumbai,2016-01-05,2016,Angel,53000.0,,,0.053
+99,NexaKart,E-Commerce,,Mumbai,2016-01-12,2016,Seed,520000.0,"Lightspeed Venture Partners, Kalaari, YCombinator",,0.52
+100,QuantaSoft Private Limited,Technology,Analytics,Unknown,2016-01-15,2016,Series A,,"Accel, Sequoia Capital, Matrix Partners India, Blume Ventures",Includes secondary sale,
+101,UdaanChat,Consumer Internet,Classifieds,New Delhi,2016-01-19,2016,Seed,1000000.0,Kalaari Capital ; Chiratae Ventures; Lightspeed Venture Partners,,1.0
+102,\xc2\xa0RasaSoft,Technology,Cyber Security,Mumbai,2016-01-19,2016,Series A,2600000.0,Sequoia Capital,,2.6
+103,devamove,Unknown,Warehousing,Gurugram,2016-01-19,2016,Series A,4900000.0,"Sequoia Capital, Lightspeed Venture Partners",,4.9
+104,PixelLend,FinTech,Wealth Management,Bengaluru,2016-01-21,2016,Angel,,500 Startups; Venture Catalysts; Y Combinator,,
+105,ORBITCURE,Healthcare,Telemedicine,Hyderabad,2016-01-22,2016,Angel,88000.0,Venture Catalysts,,0.088
+106,EmberLearn,EdTech,Online Tutoring,Chennai,2016-01-23,2016,Series A,4400000.0,,,4.4
+107,gangaguru,EdTech,Online Tutoring,New Delhi,2016-01-23,2016,Seed,,,,
+108,ikonlearn,EdTech,K-12 Learning,Unknown,2016-01-27,2016,Series A,2100000.0,"matrix partners india, Helion Venture Partners",,2.1
+109,RupeeTrip,travel,,Unknown,2016-01-31,2016,Angel,77000.0,"Y Combinator , 500 Startups , Chiratae Ventures and Indian Angel Network",,0.077
+110,UdaanClass,EdTech,Test Preparation,Noida,2016-01-31,2016,Series A,4100000.0,"SEQUOIA CAPITAL, Matrix Partners India, Accel Partners, Elevation",,4.1
+111,ZealKrishi,Agritech,Farm Marketplace,Gurugram,2016-02-03,2016,Seed,480000.0,"Y Combinator, blume ventures",,0.48
+112,MangoCart,E-Commerce,Online Marketplace,Bengaluru,2016-02-04,2016,Series A,9500000.0,Matrix Partners India,Includes secondary sale,9.5
+113,HexaLend Private Limited,FinTech,Online Lending,Noida,2016-02-08,2016,Seed,,Mumbai Angels,,
+114,\xc2\xa0HarmonySpace,real estate,,Mumbai,2016-02-14,2016,Series A,5100000.0,"Accel Partners,IDG Ventures India",,5.1
+115,ChakraShop,E-Commerce,Furniture E-Commerce,Bengaluru,2016-02-15,2016,Series A,11000000.0,Nexus Venture Partners,,11.0
+116,GangaDesk,SaaS,,Bengaluru,2016-02-16,2016,Seed,710000.0,"SEQUOIA CAPITAL, Matrix Partners India, Indian Angel Network",,0.71
+117,GANGAPAY,FinTech,Wealth Management,Pune,2016-02-17,2016,Seed,630000.0,,,0.63
+118,MangoPay,FinTech,Digital Payments,Bengaluru,2016-02-17,2016,Series B,12000000.0,,,12.0
+119,WaveMed.com,Healthcare,,Mumbai,2016-02-17,2016,Seed,820000.0,AngelList India,,0.82
+120,KiraCash,FinTech,Wealth Management,Pune,2016-02-19,2016,Seed,420000.0,"Kalaari Capitals, YCombinator",,0.42
+121,HarmonyTiffin,Food & Beverage,Food Delivery,Gurugram,2016-02-25,2016,Seed,500000.0,"Mumbai Angels, Venture Catalysts",,0.5
+122,QuantaFarm,Agritech,,Unknown,2016-02-28,2016,Seed,810000.0,"Indian Angel Network, Venture Catalysts",,0.81
+123,LumiWallet,FinTech,Wealth Management,Mumbai,2016-03-05,2016,Angel,430000.0,Indian Angel Network,,0.43
+124,EmberLend,Financial Technology,Online Lending,Gurugram,2016-03-06,2016,Angel,130000.0,Venture Catalysts,,0.13
+125,UrbanTiffin,FoodTech,Packaged Foods,Gurugram,2016-03-09,2016,Seed,180000.0,"blume ventures, Venture Catalysts",,0.18
+126,FusionScholar,EdTech,Online Tutoring,Noida,2016-03-14,2016,Seed,,Kalaari Capital ; 500startups; Lightspeed Venture Partners; Y Combinator,,
+127,embership,Logistics,Last Mile Delivery,Gurugram,2016-03-16,2016,Series A,4400000.0,Nexus Venture,,4.4
+128,IndusTech,Technology,Analytics,Noida,2016-03-22,2016,Series A,5200000.0,"Info Edge Ventures, Accel Partners, Sequoia Capital",,5.2
+129,EchoCure,Healthcare,Online Pharmacy,Unknown,2016-03-28,2016,Angel,52000.0,Mumbai Angels,,0.052
+130,SwiftChat,Consumer Internet,Content Platform,Bengaluru,2016-03-30,2016,Series A,2700000.0,"Sequoia Capital,Lightspeed India Partners",,2.7
+131,UdaanShop,E-Commerce,Online Marketplace,New Delhi,2016-04-02,2016,Series B,43000000.0,accel partners,,43.0
+132,VayuSpace,Real Estate,,Bengaluru,2016-04-09,2016,Seed,,500startups,,
+133,LotusBuzz,Consumer Internet,Content Platform,Hyderabad,2016-04-17,2016,Angel,86000.0,Y Combinator,Follow on funding,0.086
+134,IkonBazaar,E-Commerce,Furniture E-Commerce,Bengaluru,2016-04-18,2016,Series A,,Elevation Capital,,
+135,ChakraHealth,Unknown,Fitness,Mumbai,2016-04-22,2016,Angel,130000.0,Mumbai Angels,,0.13
+136,GANGAFIN,FinTech,Wealth Management,New Delhi,2016-04-24,2016,Seed,960000.0,"Mumbai Angels, Lightspeed Ventures",,0.96
+137,CHAKRAMART,Unknown,,Bengaluru,2016-04-26,2016,Seed,730000.0,"Y-Combinator,Indian Angel Network,500 Startups,Matrix Partners India",,0.73
+138,QuantaShip,Logistics,Freight Marketplace,New Delhi,2016-04-28,2016,Series A,4000000.0,"Accel Partners, Chiratae Ventures",,4.0
+139,PixelClass,EdTech,K-12 Learning,Bengaluru,2016-05-08,2016,Seed,2600000.0,"Nexus Venture Partners, Lightspeed",,2.6
+140,SwiftShop,Unknown,Fashion E-Commerce,Hyderabad,2016-05-08,2016,Seed,1200000.0,"Indian Angel Network, 500 Startups, YCombinator",,1.2
+141,BanyanOps,SaaS,,Bengaluru,2016-05-10,2016,Angel,61000.0,"blume ventures, Indian Angel Network, 500 Startups",,0.061
+142,KaveriArena,Gaming,eSports,Bengaluru,2016-05-10,2016,Series A,3900000.0,"Accel Partners, Info Edge Ventures , Matrix Partners India",,3.9
+143,OptiHealth,Healthcare,Telemedicine,Ahmedabad,2016-05-10,2016,Series A,3400000.0,"Elevation Capital,Sequoia Capital",,3.4
+144,NovaCash,Unknown,InsurTech,Bengaluru,2016-05-13,2016,Seed,1900000.0,venture catalysts; Indian Angel Network,,1.9
+145,VedaCloud,Software as a Service,CRM Software,New Delhi,2016-05-14,2016,Series A,6600000.0,Undisclosed Investor,,6.6
+146,FusionChat,Consumer Internet,Classifieds,Gurugram,2016-05-21,2016,Series B,24000000.0,"matrix partners india, Accel Partners, Blume Ventures",,24.0
+147,TrekVoyage Private Limited,Unknown,Bus Ticketing,Gurugram,2016-05-23,2016,Debt Funding,4000000.0,Trifecta Capital,,4.0
+148,AmberShop,E-Commerce,Furniture E-Commerce,Ahmedabad,2016-05-25,2016,Angel,,Chiratae Ventures,,
+149,ZenScholar Pvt Ltd,EdTech,Skill Development,Pune,2016-05-25,2016,Series A,1200000.0,Matrix Partners India; SEQUOIA CAPITAL; Blume Ventures,,1.2
+150,DhanWallet,FinTech,InsurTech,Pune,2016-05-27,2016,Seed,1700000.0,AngelList India,,1.7
+151,IndusWallet,FinTech,Digital Payments,Bengaluru,2016-05-27,2016,Series A,5000000.0,"Accel Partners, Lightspeed India Partners, Kalaari Capital, Nexus Venture Partners",,5.0
+152,MangoWallet Private Limited,FinTech,Wealth Management,New Delhi,2016-05-27,2016,Seed,540000.0,AngelList India,,0.54
+153,novamart,E-Commerce,Online Marketplace,Pune,2016-05-27,2016,Series A,,blume ventures; Nexus Ventures Partners,,
+154,ChakraChat,Consumer Internet,,New Delhi,2016-06-02,2016,Seed,,"IAN, 500 Startups, Y Combinator",,
+155,SwiftScholar,EdTech,Online Tutoring,Mumbai,2016-06-03,2016,Angel,150000.0,"Indian Angel Network , Venture Catalysts, AngelList India and 500 Startups",,0.15
+156,PixelScholar.com,Education Technology,Online Tutoring,Bengaluru,2016-06-04,2016,Series A,2700000.0,Nexus Venture,,2.7
+157,DevaArena,Gaming,Mobile Gaming,New Delhi,2016-06-06,2016,Angel,130000.0,"500startups, Venture Catalysts",,0.13
+158,ChakraLabs,Technology,Analytics,Bengaluru,2016-06-08,2016,Angel,59000.0,"Chiratae Ventures ,Kalaari Capital,500 Startups",,0.059
+159,JugaadCloud,SaaS,,Mumbai,2016-06-08,2016,Angel,160000.0,Blume Ventures,,0.16
+160,HexaLabs,Technology,IoT,Unknown,2016-06-13,2016,Series A,,Nexus Ventures Partners,,
+161,FusionAI,Technology,IoT,Ahmedabad,2016-06-18,2016,Series A,4200000.0,"sequoia capital, Accel Partners",,4.2
+162,SWIFTSHIP,Logistics & Supply Chain,Last Mile Delivery,Gurugram,2016-06-23,2016,Series B,11000000.0,"Sequoia Capital, Accel Partners",,11.0
+163,DhanKart,E-Commerce,Online Marketplace,Bengaluru,2016-07-03,2016,Seed,660000.0,"Kalaari Capital, Nexus Venture Partners",,0.66
+164,HexaSoft,Technology,Artificial Intelligence,Pune,2016-07-03,2016,Angel,72000.0,"y combinator, 500startups, Indian Angel Network (IAN), Chiratae Ventures",,0.072
+165,orbitcure,Healthcare,Telemedicine,Hyderabad,2016-07-07,2016,Seed,,Indian Angel Network; sequoia capital; Blume Ventures; Venture Catalysts,,
+166,TrekHealth,Healthcare,Fitness,Bengaluru,2016-07-12,2016,Series A,4700000.0,Nexus Venture Partners,,4.7
+167,PranaCloud Pvt Ltd,SaaS,Marketing Automation,Bengaluru,2016-07-13,2016,Angel,350000.0,"AngelList India, Indian Angel Network (IAN), Y-Combinator",,0.35
+168,TaraLabs,Technology,Artificial Intelligence,Noida,2016-07-13,2016,Angel,130000.0,"Chiratae Ventures , AngelList India",,0.13
+169,HarmonyKart,Unknown,Online Marketplace,Bengaluru,2016-07-18,2016,Seed,930000.0,"Blume Ventures, Indian Angel Network",,0.93
+170,UdaanChat Pvt Ltd,Consumer Internet,Classifieds,New Delhi,2016-07-20,2016,Series A,4300000.0,"Accel Partners, IDG Ventures India, Helion Venture Partners",,4.3
+171,BlipConnect,Consumer Internet,Ride Hailing,Mumbai,2016-07-22,2016,Series A,5000000.0,"Kalaari Capital, Lightspeed Venture Partners, Sequoia Capital , Accel Partners",,5.0
+172,GangaPay,FinTech,Wealth Management,Pune,2016-07-24,2016,Series A,4100000.0,blume ventures,,4.1
+173,PixelGuru,EdTech,K-12 Learning,Pune,2016-07-24,2016,Series A,6300000.0,"Accel Partners,IDG Ventures India ,Matrix Partners",,6.3
+174,BharatFin,FinTech,Online Lending,Gurugram,2016-07-27,2016,Seed,1500000.0,"Kalaari Capital, Y-Combinator, 500 startups, Accel Partners",,1.5
+175,EmberKart,E-Commerce,Grocery Delivery,Pune,2016-07-27,2016,Seed,1700000.0,"Y-Combinator, Indian Angel Network",,1.7
+176,dhansocial,Consumer Internet,Content Platform,Hyderabad,2016-08-03,2016,Seed,1000000.0,"Nexus Ventures Partners, Sequoia",,1.0
+177,RUPEEBUZZ,Consumer Internet,Classifieds,Mumbai,2016-08-04,2016,Seed,,AngelList India,,
+178,MangoShop,E-Commerce,Fashion E-Commerce,Bengaluru,2016-08-10,2016,Series A,,,,
+179,GATIMED,Healthcare,Telemedicine,Bengaluru,2016-08-13,2016,Debt Funding,1900000.0,"InnoVen Capital , Stride Ventures",,1.9
+180,FusionClass,EdTech,Online Tutoring,New Delhi,2016-08-14,2016,Series A,2700000.0,"Accel, Sequoia Capital",,2.7
+181,HexaWallet,FinTech,Digital Payments,New Delhi,2016-08-16,2016,Seed,1500000.0,Indian Angel Network & Blume Ventures,,1.5
+182,OptiLabs,Technology,IoT,Hyderabad,2016-08-21,2016,Angel,120000.0,Indian Angel Network (IAN),,0.12
+183,ChakraShop,Unknown,Furniture E-Commerce,Bengaluru,2016-08-22,2016,Series B,,"Helion Venture Partners, Nexus Venture Partners",,
+184,EchoCart,E-Commerce,Fashion E-Commerce,Gurugram,2016-08-25,2016,Series B,,"Accel Partners, Bessemer Venture Partners, Tiger Global Management, Elevation Capital",,
+185,EmberLend,FinTech,Online Lending,Gurugram,2016-08-26,2016,Seed,400000.0,"YCombinator, Accel",,0.4
+186,WaveSocial,Consumer Internet,Ride Hailing,Bengaluru,2016-08-28,2016,Angel,88000.0,500 Startups and Chiratae Ventures,,0.088
+187,urbanmed,Healthcare,Telemedicine,Gurugram,2016-08-28,2016,Series B,5800000.0,SoftBank Group,,5.8
+188,KaveriMove,Logistics,Last Mile Delivery,Unknown,2016-08-29,2016,Seed,550000.0,"Indian Angel Network, matrix partners india",,0.55
+189,OptiBite,food & beverage,Packaged Foods,Bengaluru,2016-08-31,2016,Debt Funding,15000000.0,"InnoVen Capital, Alteria Capital",,15.0
+190,BharatShip,logistics,Warehousing,Gurugram,2016-09-02,2016,Series A,3700000.0,"Elevation Capital, Lightspeed Venture Partners",,3.7
+191,WaveMove,Logistics,Last Mile Delivery,Hyderabad,2016-09-02,2016,Angel,170000.0,500 Startups and Venture Catalysts,,0.17
+192,BanyanScholar,EdTech,Test Preparation,Gurugram,2016-09-04,2016,Angel,130000.0,indian angel network; Mumbai Angels,,0.13
+193,FusionSocial,Unknown,Ride Hailing,Mumbai,2016-09-05,2016,Series B,13000000.0,Sequoia Capital,,13.0
+194,RupeeFin.com,FinTech,InsurTech,Bengaluru,2016-09-06,2016,Series A,5000000.0,,,5.0
+195,HexaTech,Technology,Artificial Intelligence,Mumbai,2016-09-10,2016,Seed,830000.0,YCombinator,Bridge round,0.83
+196,WaveTiffin,Food & Beverage,Restaurant Tech,Chennai,2016-09-12,2016,Angel,200000.0,Y Combinator,,0.2
+197,EmberStack,SaaS,Dev Tools,Unknown,2016-09-21,2016,Series A,3300000.0,SAIF Partners,,3.3
+198,PixelAI,Technology,,Bengaluru,2016-09-21,2016,Debt Funding,8800000.0,trifecta capital,,8.8
+199,FusionConnect,Consumer Internet,Social Network,Bengaluru,2016-09-22,2016,Series A,,Matrix Partners,,
+200,LotusSocial,Consumer Internet,Ride Hailing,Pune,2016-09-22,2016,Series B,46000000.0,Helion Venture Partners & sequoia capital,,46.0
+201,PIXELFIN,FinTech,Online Lending,New Delhi,2016-09-25,2016,Series A,6200000.0,"Info Edge, Accel Partners , Sequoia Capital India",Includes secondary sale,6.2
+202,EchoChat,Consumer Internet,Content Platform,New Delhi,2016-09-26,2016,Series A,4400000.0,Nexus Venture Partners,,4.4
+203,JugaadKart,E-Commerce,Grocery Delivery,Ahmedabad,2016-09-27,2016,Series A,3600000.0,Info Edge Ventures; Sequoia Capital; blume ventures,Existing investors participated,3.6
+204,RupeeEats,food & beverage,Restaurant Tech,Bengaluru,2016-09-28,2016,Seed,800000.0,Matrix Partners India & Y Combinator,,0.8
+205,TARALEND,FinTech,Wealth Management,Gurugram,2016-09-29,2016,Seed,,Blume Ventures,,
+206,VayuChat,Consumer Internet,Content Platform,Gurugram,2016-10-03,2016,Series B,3900000.0,"Helion Venture Partners , NVP",,3.9
+207,PixelClass,EdTech,,Unknown,2016-10-09,2016,Series A,,Nexus Venture Partners,,
+208,PixelClass,EdTech,,Unknown,2016-10-09,2016,Series A,,Nexus Venture Partners,,
+209,EmberHaul Pvt Ltd,logistics,Fleet Management,New Delhi,2016-10-15,2016,Series A,6400000.0,"Lightspeed Venture Partners, Accel Partners, Matrix Partners, Sequoia Capital",,6.4
+210,DevaCare,Healthcare,Online Pharmacy,Kolkata,2016-10-16,2016,Series A,2700000.0,"SAIF Partners, Nexus Venture Partners",,2.7
+211,JugaadShop.com,E-Commerce,,Pune,2016-10-16,2016,Seed,2400000.0,Kalaari Capital ; Matrix Partners India,,2.4
+212,EmberTech,Unknown,Artificial Intelligence,Bengaluru,2016-10-21,2016,Seed,,"AngelList India , indian angel network, Kalaari Capitals",,
+213,OrbitLabs,Technology,IoT,Unknown,2016-10-23,2016,Series A,4700000.0,"Sequoia Capital, Helion Venture Partners",,4.7
+214,BanyanTiffin,Food & Beverage,Cloud Kitchen,Gurugram,2016-10-25,2016,Series B,26000000.0,"Sequoia Capital , Norwest Venture Partners, Accel Partners India",,26.0
+215,tiltcart,E-Commerce,Online Marketplace,Ahmedabad,2016-10-29,2016,Series A,,Matrix Partners India,,
+216,WaveHealth,Healthcare,,Mumbai,2016-11-02,2016,Series A,10000000.0,"Helion Venture Partners, matrix partners india, Blume Venture, Kalaari Capital",,10.0
+217,OrbitTrip,Travel,Hotel Booking,Bengaluru,2016-11-05,2016,Series A,6100000.0,Nexus Venture Partners,,6.1
+218,EchoBazaar,E-Commerce,Grocery Delivery,Mumbai,2016-11-10,2016,Seed,2400000.0,Indian Angel Network (IAN),,2.4
+219,CobaltBazaar,E-Commerce,Furniture E-Commerce,Mumbai,2016-11-11,2016,Seed,800000.0,venture catalysts,,0.8
+220,CobaltBazaar,E-Commerce,Furniture E-Commerce,Mumbai,2016-11-11,2016,Seed,800000.0,venture catalysts,,0.8
+221,SwiftChat,Consumer Internet,Content Platform,Bengaluru,2016-11-13,2016,Series B,27000000.0,"Accel Partners, Kalaari Capital, Tiger Global Management",,27.0
+222,OrbitCare,Healthcare,Diagnostics,Gurugram,2016-11-15,2016,Series A,,"Lightspeed Ventures, Sequoia Capital",,
+223,FusionAI,Technology,IoT,Ahmedabad,2016-11-26,2016,Debt Funding,3800000.0,Trifecta Capital; InnoVen Capital; Alteria Capital,,3.8
+224,VayuMove,Logistics,Fleet Management,Hyderabad,2016-12-02,2016,Seed,710000.0,Venture Catalysts,,0.71
+225,LumiAI,Technology,Artificial Intelligence,New Delhi,2016-12-04,2016,Debt Funding,4200000.0,Alteria Capital,Includes secondary sale,4.2
+226,JugaadTrip,Travel,Hotel Booking,New Delhi,2016-12-07,2016,Seed,240000.0,Accel Partners India & Y Combinator,,0.24
+227,\xc2\xa0WaveShip,Logistics,Last Mile Delivery,Bengaluru,2016-12-07,2016,Series A,5700000.0,"Accel Partners, Elevation Capital",Includes secondary sale,5.7
+228,indusconnect,Consumer Internet,Content Platform,Bengaluru,2016-12-08,2016,Seed,330000.0,Nexus Venture Partners; Sequoia Capital; Indian Angel Network,,0.33
+229,MANGOWALLET,FinTech,,New Delhi,2016-12-11,2016,Series A,,Nexus Venture Partners ; Accel Partners,,
+230,DevaArena,Games,Mobile Gaming,New Delhi,2016-12-16,2016,Seed,,"Nexus Ventures Partners, Y-Combinator, Mumbai Angels",,
+231,jugaadclass,EdTech,K-12 Learning,Gurugram,2016-12-20,2016,Series A,4100000.0,,,4.1
+232,UdaanSpace,Real Estate,Property Portal,Kolkata,2016-12-22,2016,Seed,340000.0,Lightspeed Venture Partners,,0.34
+233,HarmonyHealth,Healthcare,Telemedicine,New Delhi,2016-12-23,2016,Series A,5200000.0,Kalaari Capital,,5.2
+234,LumiBite,Food & Beverage,Food Delivery,Bengaluru,2016-12-27,2016,Series A,4500000.0,Sequoia Capital; Accel Partners; Lightspeed India Partners,,4.5
+235,LumiBite,Food & Beverage,Food Delivery,Bengaluru,2016-12-27,2016,Series A,4500000.0,Sequoia Capital; Accel Partners; Lightspeed India Partners,,4.5
+236,TiltOps,SaaS,,Gurugram,2016-12-28,2016,Seed,1700000.0,"Mumbai Angels , Y Combinator, 500 Startups",,1.7
+237,SwiftShop,E-Commerce,Fashion E-Commerce,Hyderabad,2016-12-31,2016,Series A,3000000.0,"Info Edge India, Matrix Partners India",,3.0
+238,LumiGuru,EdTech,Test Preparation,Bengaluru,2017-01-02,2017,Series B,10000000.0,"Lightspeed Venture Partners, Sequoia Capital India",,10.0
+239,RupeePay Pvt Ltd,FinTech,Digital Payments,Mumbai,2017-01-03,2017,Series A,3500000.0,"Lightspeed Venture Partners, Accel Partners India",,3.5
+240,UdaanShop,E-Commerce,,New Delhi,2017-01-03,2017,Series C,39000000.0,"Bessemer Venture Partners,KKR",,39.0
+241,BLIPLABS,Technology,IoT,Unknown,2017-01-06,2017,Angel,43000.0,"Chiratae Ventures, 500 Startups, Venture Catalysts and Indian Angel Network (IAN)",,0.043
+242,FUSIONDESK,SaaS,Dev Tools,Mumbai,2017-01-06,2017,Series A,,Lightspeed Venture Partners,,
+243,DEVASCHOLAR,EdTech,Online Tutoring,Mumbai,2017-01-07,2017,Seed,,Chiratae Ventures; Sequoia Capital; Y-Combinator,,
+244,TrekConnect,Consumer Internet,,Bengaluru,2017-01-07,2017,Seed,,Blume Ventures; YCombinator,,
+245,VedaCloud,SaaS,,New Delhi,2017-01-11,2017,Debt Funding,15000000.0,"Trifecta Capital,Stride Ventures",Follow on funding,15.0
+246,VedaSpace,Real Estate,Property Portal,Gurugram,2017-01-20,2017,Series A,1400000.0,Helion Venture Partners,,1.4
+247,VayuBuzz,Consumer Internet,Content Platform,Gurugram,2017-01-21,2017,Seed,760000.0,Matrix Partners India,,0.76
+248,HexaWallet,FinTech,,New Delhi,2017-01-22,2017,Series A,3300000.0,"Matrix Partners India, Nexus Venture Partners , Accel Partners , Lightspeed Venture Partners",,3.3
+249,LumiStack,SaaS,HR Software,Gurugram,2017-01-22,2017,Angel,,"500 Startups India, YCombinator",,
+250,CHAKRAPAY,FinTech,Online Lending,Noida,2017-01-23,2017,Angel,110000.0,"Kalaari Capital , Y Combinator",,0.11
+251,ZenCure.com,Healthcare,Telemedicine,Unknown,2017-01-23,2017,Angel,66000.0,,,0.066
+252,BanyanBazaar,E-Commerce,Furniture E-Commerce,Hyderabad,2017-01-26,2017,Series A,3900000.0,Kalaari Capital ; Accel Partners,,3.9
+253,AmberLearn,EdTech,K-12 Learning,Mumbai,2017-01-28,2017,Angel,,"Blume Ventures, Indian Angel Network",Bridge round,
+254,GangaHarvest Pvt Ltd,Unknown,Precision Farming,Bengaluru,2017-01-29,2017,Seed,270000.0,"Blume Ventures, venture catalysts, 500 startups, Indian Angel Network",,0.27
+255,TaraBuzz,Unknown,Ride Hailing,Mumbai,2017-02-08,2017,Series A,6900000.0,IDG Ventures India,,6.9
+256,quantasoft,Technology,,Mumbai,2017-02-08,2017,Series B,17000000.0,"Sequoia Capital, Lightspeed Venture Partners",,17.0
+257,VedaConnect,Consumer Internet,,Hyderabad,2017-02-14,2017,Series A,5300000.0,sequoia capital,,5.3
+258,IndusPay,FinTech,,Gurugram,2017-02-15,2017,Series A,10000000.0,"Kalaari, Elevation, IDG Ventures India",,10.0
+259,IndusPay,FinTech,,Gurugram,2017-02-15,2017,Series A,10000000.0,"Kalaari, Elevation, IDG Ventures India",,10.0
+260,RASAROAM,Travel,Bus Ticketing,Unknown,2017-02-22,2017,Angel,340000.0,"Indian Angel Network (IAN), Kalaari Capital",,0.34
+261,KaveriLend,FinTech,,Mumbai,2017-02-26,2017,Series A,5100000.0,,,5.1
+262,IkonCare,Healthcare,Online Pharmacy,Bengaluru,2017-02-27,2017,Seed,400000.0,Indian Angel Network,,0.4
+263,KiraQuest,Gaming,eSports,Pune,2017-03-05,2017,Seed,,Indian Angel Network,,
+264,IkonLearn,Education Technology,K-12 Learning,Mumbai,2017-03-06,2017,Series B,6500000.0,Sequoia Capital ; accel partners,,6.5
+265,MeruMed,Healthcare,Diagnostics,Bengaluru,2017-03-10,2017,Series B,,"Accel Partners, Blume Venture, Helion Venture Partners , Sequoia Capital India",,
+266,ChakraChat,Consumer Internet,,New Delhi,2017-03-13,2017,Series A,2500000.0,,,2.5
+267,MangoBazaar,E-Commerce,,Mumbai,2017-03-21,2017,Seed,1000000.0,Nexus Venture Partners; YCombinator,,1.0
+268,EchoCart,E-Commerce,Fashion E-Commerce,Gurugram,2017-03-23,2017,Series C,100000000.0,Steadview Capital and Tiger Global Management,,100.0
+269,IkonBazaar,E-Commerce,Furniture E-Commerce,Bengaluru,2017-03-28,2017,Series B,36000000.0,Chiratae Ventures ; Lightspeed Venture Partners,Includes secondary sale,36.0
+270,TrekCure,Healthcare,Online Pharmacy,Bengaluru,2017-03-28,2017,Angel,40000.0,indian angel network; Y Combinator; Venture Catalysts,,0.04
+271,NOVATIFFIN,FoodTech,Restaurant Tech,Mumbai,2017-04-03,2017,Angel,180000.0,Indian Angel Network,Bridge round,0.18
+272,\xc2\xa0AaravHealth,Healthcare,Fitness,Pune,2017-04-07,2017,Series A,3800000.0,IDG Ventures India,,3.8
+273,TaraLend,FinTech,,Gurugram,2017-04-08,2017,Series A,3600000.0,"matrix partners india, Accel Partners",,3.6
+274,VistaChat Private Limited,Consumer Internet,Social Network,Pune,2017-04-09,2017,Angel,150000.0,"blume ventures, Mumbai Angels , Indian Angel Network",,0.15
+275,NexaKart,E-Commerce,Fashion E-Commerce,Mumbai,2017-04-13,2017,Series A,11000000.0,"Accel Partners, Nexus Venture Partners, IDG Ventures India",Existing investors participated,11.0
+276,MeruEats,Food and Beverage,Food Delivery,Pune,2017-04-14,2017,Angel,130000.0,Y Combinator,,0.13
+277,OrbitShop,E-Commerce,Online Marketplace,Kolkata,2017-04-14,2017,Angel,120000.0,"Indian Angel Network, Blume Ventures , AngelList India",,0.12
+278,HarmonyBuzz,Consumer Internet,Ride Hailing,Mumbai,2017-04-15,2017,Angel,49000.0,"500 Startups, Indian Angel Network (IAN)",,0.049
+279,OrbitWallet,FinTech,Digital Payments,Unknown,2017-04-16,2017,Debt Funding,4800000.0,Trifecta Capital and InnoVen Capital,,4.8
+280,DhanOps,SaaS,Dev Tools,Bengaluru,2017-04-17,2017,Angel,71000.0,"Indian Angel Network, Chiratae Ventures, Y Combinator , AngelList India",,0.071
+281,DhanKisan,Agritech,Farm Marketplace,New Delhi,2017-04-20,2017,Seed,300000.0,"Indian Angel Network, Y Combinator",,0.3
+282,\xc2\xa0HarmonyCash,FinTech,Online Lending,Bengaluru,2017-04-28,2017,Seed,680000.0,Accel Partners,,0.68
+283,SwiftVoyage,Travel,Hotel Booking,Bengaluru,2017-05-01,2017,Angel,270000.0,Undisclosed Investors,,0.27
+284,HARMONYOPS,SaaS,HR Software,Ahmedabad,2017-05-04,2017,Angel,91000.0,"Indian Angel Network (IAN), Venture Catalysts",,0.091
+285,FUSIONKISAN,Agri-tech,Agri Supply Chain,Hyderabad,2017-05-07,2017,Series A,3400000.0,,,3.4
+286,SuryaFin.com,FinTech,Online Lending,Mumbai,2017-05-07,2017,Series A,6500000.0,Lightspeed India Partners,,6.5
+287,AmberBuzz,Consumer Internet,Social Network,Gurugram,2017-05-09,2017,Angel,81000.0,"Blume Venture, indian angel network, Kalaari, 500 Startups",Bridge round,0.081
+288,GatiPay,FinTech,Digital Payments,Bengaluru,2017-05-14,2017,Seed,630000.0,Indian Angel Network,,0.63
+289,PixelChat,Consumer Internet,Classifieds,Bengaluru,2017-05-16,2017,Angel,350000.0,"Indian Angel Network, Blume Ventures, Venture Catalysts and chiratae ventures",,0.35
+290,DevaPay,FinTech,InsurTech,New Delhi,2017-05-22,2017,Series C,59000000.0,"bessemer venture partners, KKR , Warburg Pincus",Follow on funding,59.0
+291,RupeeConnect,Consumer Internet,,Mumbai,2017-05-26,2017,Seed,990000.0,Chiratae Ventures,Bridge round,0.99
+292,ZenScholar,EdTech,Skill Development,Pune,2017-05-26,2017,Series B,4800000.0,"Chiratae Ventures, Nexus Ventures Partners, Lightspeed Venture Partners",,4.8
+293,BharatHomes,real estate,Co-working,Mumbai,2017-05-27,2017,Angel,57000.0,IAN & 500 Startups,,0.057
+294,LotusShip,Logistics,Warehousing,Hyderabad,2017-05-30,2017,Series A,14000000.0,Nexus Venture Partners & Sequoia Capital,,14.0
+295,\xc2\xa0VayuOps,SaaS,HR Software,New Delhi,2017-06-01,2017,Angel,180000.0,"Venture Catalysts, Indian Angel Network",,0.18
+296,IkonKart,E-Commerce,Grocery Delivery,Bengaluru,2017-06-06,2017,Series A,10000000.0,Elevation & accel partners,,10.0
+297,PixelGuru,EdTech,K-12 Learning,Pune,2017-06-08,2017,Series B,,"Sequoia Capital, info edge ventures, Bessemer Venture Partners",,
+298,HarmonyHarvest,Agritech,Precision Farming,Bengaluru,2017-06-12,2017,Series B,37000000.0,Accel Partners; Sequoia,,37.0
+299,lotushealth,Unknown,Telemedicine,New Delhi,2017-06-16,2017,Seed,380000.0,"500 Startups, Venture Catalysts , Indian Angel Network",,0.38
+300,GangaDesk,SaaS,,Bengaluru,2017-06-18,2017,Series A,5200000.0,"Accel Partners, Blume Venture",,5.2
+301,GatiBuzz,Consumer Internet,Content Platform,Mumbai,2017-06-22,2017,Series B,26000000.0,SEQUOIA CAPITAL,,26.0
+302,AaravKart,E-Commerce,Grocery Delivery,Mumbai,2017-06-23,2017,Seed,520000.0,Y Combinator,,0.52
+303,OptiStack,SaaS,HR Software,Gurugram,2017-06-26,2017,Angel,190000.0,Venture Catalysts and Indian Angel Network,,0.19
+304,RupeeFin Pvt Ltd,FinTech,,Bengaluru,2017-06-27,2017,Series B,30000000.0,"Accel, Sequoia Capital, Kalaari",,30.0
+305,TiltKart.com,E-Commerce,Online Marketplace,Noida,2017-06-29,2017,Seed,1000000.0,Indian Angel Network,Follow on funding,1.0
+306,LumiBite,FoodTech,Food Delivery,Bengaluru,2017-07-02,2017,Series B,17000000.0,Elevation,Includes secondary sale,17.0
+307,IndusSoft,Unknown,,Hyderabad,2017-07-04,2017,Series A,4400000.0,"Helion Venture Partners, Sequoia Capital, lightspeed venture partners",,4.4
+308,IndusWallet,FinTech,Digital Payments,Bengaluru,2017-07-05,2017,Series B,13000000.0,"Kalaari Capital, sequoia capital, Matrix Partners India and Nexus Venture Partners",,13.0
+309,UdaanChat,Consumer Internet,Classifieds,New Delhi,2017-07-06,2017,Series B,21000000.0,"accel partners, matrix partners india, Lightspeed",,21.0
+310,GatiRoam,Travel,Bus Ticketing,Bengaluru,2017-07-09,2017,Angel,110000.0,,,0.11
+311,TiltOps,SaaS,CRM Software,Gurugram,2017-07-11,2017,Series A,4700000.0,"Matrix Partners India, Nexus Venture Partners and Accel Partners",,4.7
+312,VistaShip,Logistics & Supply Chain,Fleet Management,Bengaluru,2017-07-15,2017,Series A,4000000.0,"Blume Ventures, IDG Ventures India",,4.0
+313,LumiStack,SaaS,HR Software,Gurugram,2017-07-17,2017,Seed,460000.0,"Nexus Venture, 500 startups, Mumbai Angels",,0.46
+314,ChakraHealth,Healthcare,Fitness,Mumbai,2017-07-20,2017,Debt Funding,4500000.0,Trifecta Capital & Stride Ventures,,4.5
+315,EchoCure,Healthcare,Online Pharmacy,Noida,2017-07-20,2017,Seed,1300000.0,"blume ventures, Sequoia Capital, AngelList India",,1.3
+316,UrbanNest,Real Estate,Co-working,Bengaluru,2017-07-23,2017,Series A,4000000.0,Sequoia Capital and Chiratae Ventures,,4.0
+317,BharatLearn,EdTech,Online Tutoring,Hyderabad,2017-07-24,2017,Seed,770000.0,Indian Angel Network,,0.77
+318,AaravCart,E-Commerce,Grocery Delivery,New Delhi,2017-07-25,2017,Seed,850000.0,Sequoia Capital and Indian Angel Network,,0.85
+319,GatiCure,Healthcare,Online Pharmacy,Mumbai,2017-07-25,2017,Seed,540000.0,Nexus Venture Partners,,0.54
+320,SaathEats,Food & Beverage,Food Delivery,Mumbai,2017-07-25,2017,Angel,53000.0,Blume Ventures; indian angel network,Includes secondary sale,0.053
+321,KAVERILEND,FinTech,Digital Payments,Mumbai,2017-07-29,2017,Series B,25000000.0,Matrix Partners India; Blume Ventures,,25.0
+322,HexaPay,FinTech,,Bengaluru,2017-07-31,2017,Series A,2900000.0,"Helion Venture Partners , Nexus Venture, Accel Partners",,2.9
+323,DHANWALLET,FinTech,,Pune,2017-08-05,2017,Series A,6700000.0,"Lightspeed Venture Partners , Accel Partners, Helion Venture Partners, sequoia capital",,6.7
+324,zealkrishi,Agritech,Farm Marketplace,Gurugram,2017-08-05,2017,Series A,,"Accel Partners India, Sequoia Capital, Info Edge Ventures",,
+325,NovaCare,Healthcare,Online Pharmacy,Gurugram,2017-08-07,2017,Angel,220000.0,Indian Angel Network (IAN),Bridge round,0.22
+326,MangoPay,FinTech,,Bengaluru,2017-08-10,2017,Series C,60000000.0,"sequoia capital, Steadview Capital , Tiger Global",,60.0
+327,ChakraMart,E-Commerce,Grocery Delivery,Bengaluru,2017-08-11,2017,Series A,5000000.0,Elevation,,5.0
+328,FusionSocial,Consumer Internet,Ride Hailing,Mumbai,2017-08-12,2017,Series C,58000000.0,SoftBank Group,,58.0
+329,TrekConnect Pvt Ltd,Consumer Internet,Classifieds,Bengaluru,2017-08-17,2017,Series A,,Sequoia Capital,,
+330,UrbanChat,Consumer Internet,Classifieds,Bengaluru,2017-08-17,2017,Angel,110000.0,Kalaari Capital ; 500startups; indian angel network; AngelList India,,0.11
+331,BanyanTiffin,Food & Beverage,Cloud Kitchen,Gurugram,2017-08-19,2017,Series C,47000000.0,"General Atlantic , Tiger Global Management",Existing investors participated,47.0
+332,SwiftCash Pvt Ltd,FinTech,Digital Payments,Gurugram,2017-08-19,2017,Series A,6700000.0,,Follow on funding,6.7
+333,AmberBazaar,E-Commerce,,Gurugram,2017-08-21,2017,Angel,100000.0,YCombinator,Bridge round,0.1
+334,DhanSocial Pvt Ltd,Consumer Internet,Content Platform,Hyderabad,2017-08-29,2017,Series A,8400000.0,"Accel Partners India, Helion Venture Partners , sequoia capital, Blume Ventures",,8.4
+335,OrbitTrans,Logistics,Warehousing,Mumbai,2017-08-29,2017,Series A,3500000.0,Accel Partners,,3.5
+336,LumiAI,Technology,,New Delhi,2017-09-01,2017,Seed,830000.0,"Indian Angel Network, Lightspeed India Partners, Chiratae Ventures",,0.83
+337,MeruTiffin,Unknown,Restaurant Tech,Gurugram,2017-09-03,2017,Private Equity,11000000.0,"KKR, matrix partners india, Tiger Global Management",,11.0
+338,ZealBuzz,Consumer Internet,,Mumbai,2017-09-05,2017,Angel,120000.0,"AngelList India , YCombinator, Indian Angel Network",Includes secondary sale,0.12
+339,OptiHomes Pvt Ltd,real estate,Co-working,Unknown,2017-09-11,2017,Seed,470000.0,"Mumbai Angels , Indian Angel Network and Chiratae Ventures",Existing investors participated,0.47
+340,OrbitConnect Private Limited,Consumer Internet,,Bengaluru,2017-09-11,2017,Series B,,"Blume Ventures, Sequoia Capital",Existing investors participated,
+341,urbanfin,Financial Technology,,Gurugram,2017-09-13,2017,Seed,730000.0,"Venture Catalysts, Mumbai Angels",,0.73
+342,IKONLEARN,EdTech,,Mumbai,2017-09-15,2017,Series C,28000000.0,Tiger Global & General Atlantic,,28.0
+343,DhanKart,E-Commerce,Online Marketplace,Bengaluru,2017-09-16,2017,Series A,8600000.0,Elevation Capital ; Info Edge Ventures; Accel Partners,,8.6
+344,RasaSoft,Technology,Cyber Security,Mumbai,2017-09-16,2017,Series B,18000000.0,"Chiratae Ventures , Lightspeed India Partners",,18.0
+345,NovaLabs,Technology,IoT,Gurugram,2017-09-20,2017,Seed,960000.0,"Blume Ventures, Venture Catalysts",,0.96
+346,GangaPay,FinTech,,Pune,2017-09-25,2017,Series B,27000000.0,"Matrix Partners, Elevation",,27.0
+347,EchoBazaar Pvt Ltd,E-Commerce,Grocery Delivery,Mumbai,2017-09-26,2017,Series A,3300000.0,Accel Partners India,,3.3
+348,QuantaShip,Logistics,Freight Marketplace,New Delhi,2017-09-27,2017,Series B,52000000.0,accel partners,,52.0
+349,PranaHealth,Healthcare,Fitness,Bengaluru,2017-09-28,2017,Angel,110000.0,Y Combinator,,0.11
+350,DevaTech,Technology,Analytics,Bengaluru,2017-09-29,2017,Series A,2800000.0,Nexus Venture Partners,,2.8
+351,ZenCure Pvt Ltd,Healthcare,Telemedicine,Mumbai,2017-10-04,2017,Seed,360000.0,Venture Catalysts; 500 Startups; Sequoia; Lightspeed Venture Partners,,0.36
+352,FusionScholar,EdTech,,Noida,2017-10-05,2017,Series A,4500000.0,matrix partners india,,4.5
+353,mangobite,Food & Beverage,Packaged Foods,Bengaluru,2017-10-09,2017,Angel,140000.0,"Chiratae Ventures, Indian Angel Network",,0.14
+354,JugaadTrip,Travel,,New Delhi,2017-10-10,2017,Series A,2700000.0,"Sequoia Capital , Blume Ventures, Lightspeed Ventures",,2.7
+355,EmberMed Private Limited,Healthcare,Online Pharmacy,Hyderabad,2017-10-12,2017,Series A,2700000.0,Accel Partners India,Existing investors participated,2.7
+356,SaathMart Private Limited,E-Commerce,Grocery Delivery,Ahmedabad,2017-10-13,2017,Series A,9400000.0,"Kalaari Capital, Accel Partners",,9.4
+357,DevaArena,Gaming,Mobile Gaming,New Delhi,2017-10-15,2017,Debt Funding,70000000.0,"InnoVen Capital , Stride Ventures , alteria capital, Trifecta Capital",,70.0
+358,quantasoft,Technology,Analytics,Mumbai,2017-10-18,2017,Debt Funding,15000000.0,Trifecta Capital; Stride Ventures,,15.0
+359,SuryaDesk,SaaS,HR Software,Chennai,2017-10-19,2017,Angel,77000.0,,,0.077
+360,lotusbuzz,Unknown,Content Platform,Unknown,2017-10-20,2017,Seed,890000.0,500 Startups India; blume ventures; Accel Partners,,0.89
+361,FusionConnect,Consumer Internet,Social Network,Bengaluru,2017-10-22,2017,Series B,6600000.0,"Accel Partners, Helion Venture Partners, matrix partners india, Sequoia",,6.6
+362,RupeeShop,E-Commerce,Furniture E-Commerce,Bengaluru,2017-10-22,2017,Angel,170000.0,AngelList India; Kalaari Capital; Y Combinator,,0.17
+363,JugaadShop,E-Commerce,Online Marketplace,Pune,2017-10-27,2017,Debt Funding,8200000.0,Trifecta Capital and InnoVen Capital,,8.2
+364,ChakraStack,Software as a Service,Dev Tools,Hyderabad,2017-10-29,2017,Series A,4800000.0,Nexus Venture Partners & Info Edge,,4.8
+365,KiraCash Pvt Ltd,FinTech,,Pune,2017-11-03,2017,Series A,,matrix partners india,,
+366,MangoCart,E-Commerce,Online Marketplace,Bengaluru,2017-11-04,2017,Series B,20000000.0,Accel Partners India,,20.0
+367,AmberPay Pvt Ltd,FinTech,,Gurugram,2017-11-07,2017,Angel,150000.0,"500 Startups India, Y Combinator",Includes secondary sale,0.15
+368,RupeeEats,Food & Beverage,Restaurant Tech,Bengaluru,2017-11-09,2017,Series A,2100000.0,Accel Partners ; SEQUOIA CAPITAL,,2.1
+369,QuantaConnect,Consumer Internet,,Hyderabad,2017-11-10,2017,Series B,22000000.0,Tiger Global Management; Nexus Ventures Partners,,22.0
+370,banyanshop,E-Commerce,Fashion E-Commerce,Bengaluru,2017-11-10,2017,Series A,3600000.0,Blume Venture and Lightspeed Venture Partners,,3.6
+371,BharatShip,Logistics,Warehousing,Gurugram,2017-11-14,2017,Series B,,"Matrix Partners India, Norwest Venture Partners, Accel and Nexus Venture Partners",,
+372,IkonGuru,EdTech,Skill Development,Hyderabad,2017-11-14,2017,Angel,56000.0,Venture Catalysts ; Indian Angel Network; Y Combinator,,0.056
+373,QuantaFarm,Agritech,Farm Marketplace,Bengaluru,2017-11-15,2017,Series A,1500000.0,Nexus Venture Partners,,1.5
+374,PixelScholar,Education Technology,Online Tutoring,Bengaluru,2017-11-16,2017,Series B,22000000.0,Lightspeed Venture Partners; Matrix Partners India; Info Edge Ventures,Existing investors participated,22.0
+375,JUGAADSTACK,SaaS,,Pune,2017-11-17,2017,Seed,420000.0,Accel Partners,,0.42
+376,VayuChat,Consumer Internet,Content Platform,Gurugram,2017-11-21,2017,Series C,78000000.0,SEQUOIA CAPITAL,,78.0
+377,urbanbuzz,Consumer Internet,Social Network,Mumbai,2017-11-21,2017,Seed,880000.0,Indian Angel Network,,0.88
+378,VAYUMOVE,Logistics,Fleet Management,Hyderabad,2017-11-24,2017,Series A,7500000.0,"Accel Partners, Lightspeed Venture Partners, Helion Venture Partners",,7.5
+379,MangoSoft,Technology,,Kolkata,2017-11-26,2017,Series A,9100000.0,Blume Venture,,9.1
+380,UdaanClass.com,EdTech,Test Preparation,Noida,2017-11-27,2017,Debt Funding,1800000.0,Stride Ventures,,1.8
+381,VayuOps,SaaS,HR Software,New Delhi,2017-11-27,2017,Seed,790000.0,"Chiratae Ventures , Lightspeed Ventures",,0.79
+382,VayuOps,SaaS,HR Software,New Delhi,2017-11-27,2017,Seed,790000.0,"Chiratae Ventures , Lightspeed Ventures",,0.79
+383,RupeeFin,FinTech,InsurTech,Bengaluru,2017-11-28,2017,Series C,76000000.0,"Elevation Capital, Sequoia Capital",,76.0
+384,AmberConnect,Consumer Internet,Classifieds,New Delhi,2017-11-29,2017,Seed,2100000.0,y combinator; indian angel network,,2.1
+385,ZealKisan Pvt Ltd,Agritech,Farm Marketplace,Bengaluru,2017-12-07,2017,Seed,300000.0,"Venture Catalysts ,Mumbai Angels",,0.3
+386,YatriFin,FinTech,,Bengaluru,2017-12-08,2017,Seed,1500000.0,Blume Ventures,,1.5
+387,pixelfin,FinTech,Online Lending,New Delhi,2017-12-08,2017,Series B,24000000.0,tiger global management,,24.0
+388,AaravHaul,Logistics,Last Mile Delivery,New Delhi,2017-12-12,2017,Series A,5400000.0,Kalaari Capital; Nexus Venture Partners; IDG Ventures India,,5.4
+389,QubitPlay Pvt Ltd,Gaming,Mobile Gaming,Bengaluru,2017-12-18,2017,Seed,230000.0,Venture Catalysts,,0.23
+390,CobaltOps,SaaS,Dev Tools,Ahmedabad,2017-12-21,2017,Series A,5300000.0,Matrix Partners India,,5.3
+391,SwiftVoyage,travel,Hotel Booking,Bengaluru,2017-12-22,2017,Seed,1400000.0,AngelList India & blume ventures,,1.4
+392,ZenScholar,EdTech,Skill Development,Pune,2017-12-23,2017,Series C,50000000.0,Softbank Group,,50.0
+393,KiraPay,FinTech,Online Lending,Gurugram,2017-12-24,2017,Series A,5200000.0,"Helion Venture Partners , Accel",,5.2
+394,TrekVoyage,Travel Tech,Bus Ticketing,Gurugram,2017-12-24,2017,Series A,5500000.0,Kalaari Capital,,5.5
+395,mangowallet,Financial Technology,Wealth Management,New Delhi,2017-12-29,2017,Series B,22000000.0,SoftBank Group; Sequoia Capital India,,22.0
+396,WaveLend,FinTech,InsurTech,Noida,2017-12-30,2017,Seed,1800000.0,Blume Venture,,1.8
+397,HarmonyHealth Pvt Ltd,Healthcare,Telemedicine,New Delhi,2018-01-04,2018,Series B,28000000.0,Sequoia Capital,,28.0
+398,HarmonyHealth Pvt Ltd,Healthcare,Telemedicine,New Delhi,2018-01-04,2018,Series B,28000000.0,Sequoia Capital,,28.0
+399,MeruCart,E-Commerce,Furniture E-Commerce,Chennai,2018-01-15,2018,Series B,120000000.0,Helion Venture Partners; Nexus Venture Partners; Blume Ventures,,120.0
+400,QubitLend.com,FinTech,Wealth Management,Bengaluru,2018-01-15,2018,Angel,110000.0,"Indian Angel Network ,Venture Catalysts",Existing investors participated,0.11
+401,ORBITAI,Technology,Analytics,Hyderabad,2018-01-17,2018,Seed,960000.0,"Y-Combinator, Chiratae Ventures",,0.96
+402,OrbitCare,Healthcare,Diagnostics,Gurugram,2018-01-17,2018,Series B,15000000.0,Accel Partners,,15.0
+403,FusionChat,Consumer Internet,Classifieds,Gurugram,2018-01-23,2018,Series C,67000000.0,Softbank,,67.0
+404,VayuHealth,Healthcare,Telemedicine,Bengaluru,2018-01-24,2018,Series A,7900000.0,"Kalaari Capital , Accel",,7.9
+405,HexaSoft,Technology,Artificial Intelligence,Pune,2018-01-29,2018,Seed,440000.0,IAN,,0.44
+406,WavePay Pvt Ltd,FinTech,Online Lending,New Delhi,2018-01-30,2018,Seed,2400000.0,"Chiratae Ventures, Blume Ventures, AngelList India",,2.4
+407,LotusHealth,Healthcare,Telemedicine,New Delhi,2018-01-31,2018,Series A,5500000.0,sequoia capital,,5.5
+408,BharatKart,E-Commerce,,Bengaluru,2018-02-03,2018,Seed,1100000.0,matrix partners india,,1.1
+409,QuantaWallet,FinTech,InsurTech,Bengaluru,2018-02-04,2018,Series B,26000000.0,"Accel Partners, SoftBank",,26.0
+410,FusionCart,E-Commerce,Online Marketplace,New Delhi,2018-02-06,2018,Seed,670000.0,"Chiratae Ventures , y combinator, Mumbai Angels",,0.67
+411,VistaChat,Consumer Internet,,Pune,2018-02-06,2018,Seed,2700000.0,AngelList India,,2.7
+412,BlipLabs,Technology,IoT,Bengaluru,2018-02-07,2018,Seed,1400000.0,IAN,,1.4
+413,OptiConnect,Consumer Internet,Classifieds,New Delhi,2018-02-07,2018,Angel,210000.0,"Chiratae Ventures , Y-Combinator, Blume Ventures, Indian Angel Network",,0.21
+414,IkonCare,Healthcare,Online Pharmacy,Bengaluru,2018-02-08,2018,Series A,2900000.0,IDG Ventures India ; Info Edge Ventures; sequoia capital,,2.9
+415,KaveriHealth,Unknown,,Gurugram,2018-02-08,2018,Series A,10000000.0,Lightspeed Venture Partners,,10.0
+416,TiltKart,E-Commerce,Online Marketplace,Noida,2018-02-08,2018,Series A,4500000.0,"Helion Venture Partners, SEQUOIA CAPITAL",,4.5
+417,TaraLabs,Technology,Artificial Intelligence,Noida,2018-02-14,2018,Seed,1900000.0,Sequoia Capital,,1.9
+418,VedaChat,Consumer Internet,Content Platform,Bengaluru,2018-02-16,2018,Angel,120000.0,"Kalaari, Indian Angel Network",,0.12
+419,TaraBuzz,Consumer Internet,Ride Hailing,Mumbai,2018-02-17,2018,Series B,12000000.0,Elevation Capital,,12.0
+420,ZealLabs,Technology,Analytics,Gurugram,2018-02-18,2018,Angel,190000.0,"YCombinator, Indian Angel Network, Chiratae Ventures, AngelList India",,0.19
+421,CobaltBazaar,E-Commerce,Furniture E-Commerce,Mumbai,2018-02-24,2018,Series A,14000000.0,Elevation Capital,,14.0
+422,WaveMove,logistics,Last Mile Delivery,Hyderabad,2018-02-27,2018,Seed,980000.0,"500 Startups, Venture Catalysts , Mumbai Angels",,0.98
+423,NOVABITE,Food & Beverage,,Mumbai,2018-03-01,2018,Seed,860000.0,Indian Angel Network,,0.86
+424,SwiftShop.com,E-Commerce,Fashion E-Commerce,Hyderabad,2018-03-04,2018,Series B,22000000.0,"Blume Venture, Kalaari Capitals, NVP",,22.0
+425,FusionCloud,SaaS,Marketing Automation,Bengaluru,2018-03-07,2018,Series A,,"Accel Partners India, Lightspeed Venture Partners and Kalaari Capitals",,
+426,UdaanSpace,Real Estate,Property Portal,Unknown,2018-03-07,2018,Debt Funding,14000000.0,"Alteria Capital, Trifecta Capital , InnoVen Capital",,14.0
+427,KaveriTech,Technology,IoT,Bengaluru,2018-03-09,2018,Angel,170000.0,"Indian Angel Network (IAN),Y Combinator,500 Startups",,0.17
+428,IndusWallet Pvt Ltd,Unknown,Digital Payments,Bengaluru,2018-03-11,2018,Series C,89000000.0,"Lightspeed Venture Partners, sequoia capital",,89.0
+429,IndusWallet Pvt Ltd,Unknown,Digital Payments,Bengaluru,2018-03-11,2018,Series C,89000000.0,"Lightspeed Venture Partners, sequoia capital",,89.0
+430,KaveriCart,E-Commerce,Online Marketplace,Gurugram,2018-03-11,2018,Seed,2200000.0,Kalaari Capital,Existing investors participated,2.2
+431,MeruClass,EdTech,Skill Development,Gurugram,2018-03-13,2018,Series A,4300000.0,"accel partners,Sequoia Capital India",,4.3
+432,BanyanScholar,EdTech,Test Preparation,Gurugram,2018-03-18,2018,Debt Funding,13000000.0,Undisclosed Investors,,13.0
+433,OrbitLend,FinTech,Wealth Management,Mumbai,2018-03-18,2018,Angel,55000.0,"500 Startups, Y-Combinator",,0.055
+434,VEDACONNECT,Consumer Internet,Classifieds,Hyderabad,2018-03-18,2018,Series B,36000000.0,Kalaari,,36.0
+435,URBANMED,Healthcare,Telemedicine,Gurugram,2018-03-24,2018,Series C,42000000.0,"Bessemer Venture Partners, Elevation Capital",,42.0
+436,TaraChat,Consumer Internet,Content Platform,Unknown,2018-03-25,2018,Angel,95000.0,Mumbai Angels,,0.095
+437,HarmonyOps,Software as a Service,HR Software,Ahmedabad,2018-03-26,2018,Seed,380000.0,Venture Catalysts,,0.38
+438,ZenShop Pvt Ltd,E-Commerce,Furniture E-Commerce,Gurugram,2018-03-27,2018,Seed,2700000.0,Indian Angel Network,,2.7
+439,HexaTech,Technology,Artificial Intelligence,Mumbai,2018-03-28,2018,Series A,2300000.0,Sequoia Capital,Existing investors participated,2.3
+440,HexaWallet,FinTech,Digital Payments,New Delhi,2018-03-28,2018,Series B,30000000.0,,,30.0
+441,JugaadClass,EdTech,K-12 Learning,Gurugram,2018-03-28,2018,Series B,17000000.0,"Tiger Global, Sequoia Capital",Bridge round,17.0
+442,RupeePlay,Gaming,eSports,Ahmedabad,2018-03-29,2018,Seed,,,,
+443,HexaLabs,Technology,IoT,Gurugram,2018-03-30,2018,Series B,25000000.0,Undisclosed Investors,,25.0
+444,OrbitTrip,Travel,Hotel Booking,Bengaluru,2018-03-30,2018,Series B,19000000.0,Nexus Venture,,19.0
+445,ChakraHealth,Healthcare,Fitness,Mumbai,2018-03-31,2018,Seed,,y combinator & Accel Partners,,
+446,JugaadCloud,Software as a Service,Dev Tools,Mumbai,2018-04-01,2018,Seed,1800000.0,Venture Catalysts,,1.8
+447,ZealBuzz,Consumer Internet,Ride Hailing,Mumbai,2018-04-02,2018,Seed,750000.0,"Chiratae Ventures, lightspeed venture partners",,0.75
+448,GangaSocial,Consumer Internet,Social Network,Kolkata,2018-04-03,2018,Series A,5400000.0,Elevation,,5.4
+449,ChakraTrip,Travel,Online Travel Agency,Bengaluru,2018-04-06,2018,Seed,1400000.0,"Indian Angel Network, chiratae ventures",,1.4
+450,HexaBazaar,E-Commerce,Fashion E-Commerce,Pune,2018-04-07,2018,Seed,960000.0,,,0.96
+451,WaveHealth,Healthcare,Fitness,Mumbai,2018-04-11,2018,Series B,26000000.0,Accel Partners,,26.0
+452,GatiMed,Healthcare,Telemedicine,Bengaluru,2018-04-12,2018,Series A,5200000.0,Matrix Partners,,5.2
+453,UrbanClass,EdTech,,Bengaluru,2018-04-13,2018,Angel,160000.0,Y Combinator,,0.16
+454,JugaadKart,E-Commerce,,Ahmedabad,2018-04-14,2018,Series B,88000000.0,SoftBank Group,,88.0
+455,AmberShop,E-Commerce,Furniture E-Commerce,Ahmedabad,2018-04-17,2018,Debt Funding,62000000.0,Trifecta Capital,,62.0
+456,QuantaShip Private Limited,Logistics,Freight Marketplace,New Delhi,2018-04-17,2018,Series C,,"Sequoia Capital , Steadview Capital and Matrix Partners India",,
+457,LotusVoyage,Travel,Online Travel Agency,Bengaluru,2018-04-21,2018,Angel,58000.0,Venture Catalysts & 500 startups,,0.058
+458,NovaScholar,Education Technology,Test Preparation,Kolkata,2018-04-22,2018,Series A,8300000.000000001,Nexus Venture,,8.3
+459,NovaScholar,Education Technology,Test Preparation,Kolkata,2018-04-22,2018,Series A,8300000.000000001,Nexus Venture,,8.3
+460,QuantaScholar,EdTech,K-12 Learning,Bengaluru,2018-05-01,2018,Angel,91000.0,"Indian Angel Network, blume ventures, Venture Catalysts, Kalaari Capital",Existing investors participated,0.091
+461,RupeeBuzz.com,Consumer Internet,Classifieds,Mumbai,2018-05-03,2018,Series A,6500000.0,"Nexus Venture Partners, Accel Partners, Info Edge India",,6.5
+462,LumiSocial Pvt Ltd,Consumer Internet,Classifieds,Bengaluru,2018-05-05,2018,Series A,8900000.0,"Sequoia Capital, Lightspeed Venture Partners and IDG Ventures India",Existing investors participated,8.9
+463,OptiBite,FoodTech,Packaged Foods,Bengaluru,2018-05-06,2018,Series B,,Accel Partners,,
+464,PranaCloud,SaaS,Marketing Automation,Bengaluru,2018-05-06,2018,Seed,480000.0,Venture Catalysts,,0.48
+465,AmberFin,FinTech,,Bengaluru,2018-05-08,2018,Series A,11000000.0,sequoia capital; Lightspeed Ventures,,11.0
+466,BanyanLabs,Technology,IoT,Hyderabad,2018-05-09,2018,Seed,800000.0,Venture Catalysts; 500 Startups; Matrix Partners India,,0.8
+467,\xc2\xa0AaravHealth,Healthcare,Fitness,Pune,2018-05-09,2018,Series B,,"SoftBank Group , matrix partners india, Accel Partners",,
+468,CobaltDesk,SaaS,CRM Software,Bengaluru,2018-05-12,2018,Seed,1200000.0,Mumbai Angels,Existing investors participated,1.2
+469,TrekStack,SaaS,Marketing Automation,Mumbai,2018-05-12,2018,Angel,100000.0,"500 Startups India,AngelList India",,0.1
+470,MangoBite,Food & Beverage,Packaged Foods,Bengaluru,2018-05-13,2018,Seed,560000.0,"AngelList India, Venture Catalysts, Lightspeed India Partners",,0.56
+471,BlipWallet,FinTech,Wealth Management,Hyderabad,2018-05-15,2018,Seed,,"Kalaari Capital, Chiratae Ventures, Y-Combinator",,
+472,\xc2\xa0VayuBazaar,E-Commerce,Online Marketplace,Gurugram,2018-05-19,2018,Seed,600000.0,Blume Ventures,,0.6
+473,RasaHealth,Healthcare,Diagnostics,Pune,2018-05-22,2018,Series A,6200000.0,"Nexus Venture Partners, Helion Venture Partners",,6.2
+474,SwiftAI,Technology,Cyber Security,Ahmedabad,2018-05-24,2018,Series A,3300000.0,"Accel Partners, IDG Ventures India",,3.3
+475,SwiftAI,Technology,Cyber Security,Ahmedabad,2018-05-24,2018,Series A,3300000.0,"Accel Partners, IDG Ventures India",,3.3
+476,BHARATROAM,Travel,Hotel Booking,Mumbai,2018-05-25,2018,Seed,1100000.0,Venture Catalysts and 500 Startups India,,1.1
+477,DevaScholar,EdTech,Online Tutoring,Mumbai,2018-05-25,2018,Series A,5600000.0,Nexus Venture Partners & Sequoia Capital,,5.6
+478,KaveriSocial,Consumer Internet,Social Network,Chennai,2018-05-26,2018,Series A,3700000.0,Accel Partners,,3.7
+479,PixelAI,Technology,Artificial Intelligence,Bengaluru,2018-05-26,2018,Series A,5000000.0,IDG Ventures India,,5.0
+480,WaveTiffin,Food and Beverage,Restaurant Tech,Chennai,2018-05-27,2018,Seed,290000.0,"Y Combinator, Matrix Partners India, Lightspeed",Existing investors participated,0.29
+481,SwiftConnect,Unknown,Content Platform,Mumbai,2018-05-30,2018,Series A,11000000.0,Nexus Venture,,11.0
+482,DevaChef,FoodTech,Cloud Kitchen,Mumbai,2018-06-01,2018,Series A,3100000.0,"IDG Ventures India , SAIF Partners, Nexus Venture Partners",,3.1
+483,JugaadShop,E-Commerce,Online Marketplace,Pune,2018-06-02,2018,Series A,5500000.0,"Lightspeed Venture Partners, Kalaari Capitals",,5.5
+484,WaveSocial,Consumer Internet,Ride Hailing,Bengaluru,2018-06-03,2018,Seed,670000.0,"Accel Partners , 500startups, Indian Angel Network (IAN), Venture Catalysts",,0.67
+485,BharatDesk.com,SaaS,Dev Tools,Ahmedabad,2018-06-10,2018,Seed,380000.0,500 Startups,,0.38
+486,GATIROAM,Unknown,,Bengaluru,2018-06-10,2018,Seed,1300000.0,"Y Combinator , 500 Startups",,1.3
+487,chakrabuzz,Consumer Internet,Classifieds,Mumbai,2018-06-11,2018,Seed,1300000.0,"lightspeed venture partners, 500 Startups India",,1.3
+488,AmberBuzz Pvt Ltd,Consumer Internet,Social Network,Gurugram,2018-06-12,2018,Seed,2900000.0,"Y Combinator,Sequoia Capital,matrix partners india,Accel Partners",,2.9
+489,devatech,Technology,Analytics,Bengaluru,2018-06-17,2018,Series B,15000000.0,Matrix Partners India,,15.0
+490,AmberBazaar.com,E-Commerce,Online Marketplace,Gurugram,2018-06-21,2018,Seed,1100000.0,Blume Ventures & Kalaari Capital,,1.1
+491,SuryaBazaar,E-Commerce,Grocery Delivery,New Delhi,2018-06-29,2018,Seed,950000.0,Nexus Venture,,0.95
+492,JUGAADSOFT,Technology,Artificial Intelligence,Bengaluru,2018-07-02,2018,Seed,2100000.0,Blume Ventures and Nexus Venture Partners,,2.1
+493,LotusHealth,Healthcare,Telemedicine,New Delhi,2018-07-12,2018,Series B,12000000.0,Info Edge Ventures and Accel Partners India,,12.0
+494,RupeeConnect,Consumer Internet,Social Network,Mumbai,2018-07-12,2018,Series A,13000000.0,Lightspeed Ventures & Accel Partners,,13.0
+495,harmonyfin,FinTech,,Bengaluru,2018-07-12,2018,Seed,3700000.0,"Blume Ventures, Mumbai Angels , IAN, Y Combinator",,3.7
+496,harmonyfin,FinTech,,Bengaluru,2018-07-12,2018,Seed,3700000.0,"Blume Ventures, Mumbai Angels , IAN, Y Combinator",,3.7
+497,MeruEats,FoodTech,Food Delivery,Pune,2018-07-13,2018,Seed,410000.0,"Venture Catalysts, Indian Angel Network",,0.41
+498,DhanOps.com,SaaS,Dev Tools,Bengaluru,2018-07-15,2018,Seed,630000.0,Indian Angel Network; Blume Ventures,Follow on funding,0.63
+499,ChakraPay,FinTech,Online Lending,Noida,2018-07-20,2018,Seed,1200000.0,Kalaari Capital; Mumbai Angels,,1.2
+500,BharatMart,E-Commerce,Furniture E-Commerce,Pune,2018-07-23,2018,Series A,,,,
+501,TiltCart,E-Commerce,,Ahmedabad,2018-07-25,2018,Series B,30000000.0,Undisclosed Investors,,30.0
+502,BharatConnect,Consumer Internet,,Bengaluru,2018-07-26,2018,Angel,140000.0,Venture Catalysts,,0.14
+503,UdaanChat,Consumer Internet,Classifieds,New Delhi,2018-07-26,2018,Series C,110000000.0,Tiger Global Management,,110.0
+504,CobaltSocial,Consumer Internet,Social Network,Bengaluru,2018-07-29,2018,Seed,,"500 Startups, Nexus Ventures Partners",,
+505,GANGAKART,E-Commerce,Online Marketplace,Mumbai,2018-08-01,2018,Seed,760000.0,indian angel network,,0.76
+506,GANGAKART,E-Commerce,Online Marketplace,Mumbai,2018-08-01,2018,Seed,760000.0,indian angel network,,0.76
+507,IndusConnect,Consumer Internet,,Bengaluru,2018-08-01,2018,Series A,4500000.0,Accel Partners,,4.5
+508,IkonConnect,Consumer Internet,Classifieds,Gurugram,2018-08-04,2018,Series A,7100000.0,Accel; Kalaari Capital,,7.1
+509,TrekSocial,Consumer Internet,Classifieds,Noida,2018-08-09,2018,Series A,2900000.0,,,2.9
+510,GATISPACE,Real Estate,Co-working,Pune,2018-08-10,2018,Seed,510000.0,"Sequoia Capital, YCombinator and mumbai angels",Follow on funding,0.51
+511,\xc2\xa0AmberMart,E-Commerce,Furniture E-Commerce,Hyderabad,2018-08-11,2018,Angel,110000.0,Venture Catalysts ; 500startups,,0.11
+512,QubitLend Private Limited,FinTech,Wealth Management,Bengaluru,2018-08-12,2018,Seed,,Nexus Venture Partners,,
+513,HEXAPAY,FinTech,Wealth Management,Bengaluru,2018-08-13,2018,Series B,44000000.0,Undisclosed Investor,Bridge round,44.0
+514,GatiBite,Food & Beverage,Packaged Foods,New Delhi,2018-08-14,2018,Angel,130000.0,"Y Combinator, Venture Catalysts and 500 Startups",,0.13
+515,NexaStack Pvt Ltd,SaaS,CRM Software,Kolkata,2018-08-14,2018,Series A,1800000.0,"Elevation, blume ventures, Matrix Partners India, Kalaari",,1.8
+516,AmberLearn,EdTech,,Mumbai,2018-08-15,2018,Seed,1100000.0,Blume Ventures,,1.1
+517,OptiScholar,EdTech,Skill Development,Pune,2018-08-18,2018,Angel,100000.0,"Mumbai Angels, chiratae ventures, indian angel network, Venture Catalysts",,0.1
+518,DhanKisan,Agritech,,New Delhi,2018-08-22,2018,Debt Funding,2800000.0,Alteria Capital,,2.8
+519,SaathCart,E-Commerce,Furniture E-Commerce,New Delhi,2018-08-23,2018,Series A,9400000.0,"Nexus Venture Partners, Elevation",,9.4
+520,HarmonyConnect,Consumer Internet,,Bengaluru,2018-08-24,2018,Series A,1900000.0,Kalaari Capitals; Lightspeed Venture Partners; Accel Partners; Sequoia,,1.9
+521,VedaConnect,Consumer Internet,Classifieds,Hyderabad,2018-08-24,2018,Series C,45000000.0,"Lightspeed Venture Partners , Warburg Pincus, Matrix Partners",,45.0
+522,DevaCare,Healthcare,Online Pharmacy,Kolkata,2018-08-28,2018,Series B,11000000.0,lightspeed venture partners; Accel Partners; Bessemer Venture,,11.0
+523,WaveMove,Logistics & Supply Chain,Last Mile Delivery,Hyderabad,2018-08-31,2018,Series A,2600000.0,Elevation,,2.6
+524,NovaCare,Healthcare,Online Pharmacy,Gurugram,2018-09-01,2018,Seed,,blume ventures and Accel Partners,,
+525,NovaCare,Healthcare,Online Pharmacy,Gurugram,2018-09-01,2018,Seed,,blume ventures and Accel Partners,,
+526,UrbanTrip,Travel,Bus Ticketing,Gurugram,2018-09-10,2018,Series A,,"Blume Ventures, IDG Ventures India",,
+527,IndusPay,FinTech,InsurTech,Gurugram,2018-09-12,2018,Debt Funding,13000000.0,Stride Ventures,Existing investors participated,13.0
+528,HarmonyHarvest,Agritech,Precision Farming,Bengaluru,2018-09-14,2018,Series C,33000000.0,Norwest Venture Partners,,33.0
+529,JUGAADHOMES,Real Estate,Property Portal,Mumbai,2018-09-15,2018,Series A,,Blume Venture,,
+530,banyancash,FinTech,Online Lending,Hyderabad,2018-09-15,2018,Series A,6400000.0,Accel Partners,,6.4
+531,VedaPay,Financial Technology,Online Lending,Mumbai,2018-09-17,2018,Angel,260000.0,Indian Angel Network ; blume ventures; AngelList India,Follow on funding,0.26
+532,RupeeEats,Food & Beverage,Restaurant Tech,Bengaluru,2018-09-18,2018,Series B,9600000.0,"Matrix Partners India , Helion Venture Partners",,9.6
+533,QubitShop Pvt Ltd,E-Commerce,Furniture E-Commerce,Noida,2018-09-20,2018,Series A,5100000.0,"Nexus Venture Partners , SEQUOIA CAPITAL, Blume Ventures",,5.1
+534,WaveShop,E-Commerce,Grocery Delivery,Pune,2018-09-20,2018,Seed,1600000.0,,Follow on funding,1.6
+535,OrbitLabs,Technology,IoT,Bengaluru,2018-09-22,2018,Series B,11000000.0,"Accel Partners, Info Edge Ventures, Nexus Venture Partners",,11.0
+536,SwiftSoft,Technology,Cyber Security,Mumbai,2018-09-23,2018,Seed,1400000.0,Chiratae Ventures,,1.4
+537,UrbanClass,EdTech,Online Tutoring,Unknown,2018-10-01,2018,Seed,880000.0,"Indian Angel Network, Y Combinator",,0.88
+538,VayuMove Pvt Ltd,Logistics & Supply Chain,Fleet Management,Hyderabad,2018-10-01,2018,Series B,13000000.0,"Blume Ventures, kalaari capital",,13.0
+539,CobaltLabs,Technology,Artificial Intelligence,Mumbai,2018-10-05,2018,Seed,,"Blume Ventures, Indian Angel Network, Venture Catalysts , mumbai angels",,
+540,NexaKart,E-Commerce,Fashion E-Commerce,Mumbai,2018-10-05,2018,Series B,24000000.0,Nexus Venture Partners,,24.0
+541,CobaltBazaar,E-Commerce,Furniture E-Commerce,Mumbai,2018-10-06,2018,Series B,18000000.0,"Sequoia Capital, IDG Ventures India , Accel Partners",,18.0
+542,FusionConnect,Consumer Internet,Social Network,Bengaluru,2018-10-10,2018,Series C,130000000.0,,,130.0
+543,VayuCure,Healthcare,Fitness,New Delhi,2018-10-10,2018,Series A,,IDG Ventures India,,
+544,GangaHarvest,Agritech,Precision Farming,Bengaluru,2018-10-11,2018,Debt Funding,5400000.0,Undisclosed Investors,,5.4
+545,bharathomes,Real Estate,Co-working,Mumbai,2018-10-12,2018,Seed,,"Indian Angel Network,matrix partners india",,
+546,MeruPay,Financial Technology,,Gurugram,2018-10-22,2018,Series A,,"Sequoia Capital India, matrix partners india, Accel Partners",,
+547,NovaScholar,EdTech,Test Preparation,Kolkata,2018-10-22,2018,Series B,7600000.0,"Matrix Partners, Accel Partners India, IDG Ventures India , sequoia capital",,7.6
+548,LumiSocial,Consumer Internet,Classifieds,Bengaluru,2018-10-24,2018,Series B,37000000.0,"Info Edge Ventures, sequoia capital, blume ventures",,37.0
+549,LotusVoyage,Travel Tech,,Bengaluru,2018-10-25,2018,Seed,1700000.0,Sequoia Capital; YCombinator,,1.7
+550,SwiftGuru,EdTech,Skill Development,Bengaluru,2018-10-30,2018,Angel,140000.0,Mumbai Angels,,0.14
+551,NEXAWALLET,FinTech,Online Lending,Mumbai,2018-11-01,2018,Seed,1100000.0,500startups,,1.1
+552,AaravKart Pvt Ltd,E-Commerce,Grocery Delivery,Mumbai,2018-11-02,2018,Series A,5600000.0,IDG Ventures India,,5.6
+553,BharatRoam,Travel Tech,Hotel Booking,Mumbai,2018-11-04,2018,Series A,17000000.0,Accel Partners,,17.0
+554,\xc2\xa0PixelLabs,Technology,Analytics,Gurugram,2018-11-05,2018,Seed,620000.0,500startups; Blume Venture; Kalaari Capital,,0.62
+555,MangoGuru,EdTech,Test Preparation,Ahmedabad,2018-11-06,2018,Series A,3600000.0,Lightspeed India Partners,,3.6
+556,\xc2\xa0HexaCash,Financial Technology,InsurTech,Gurugram,2018-11-06,2018,Series A,13000000.0,"Helion Venture Partners , Blume Ventures",,13.0
+557,MangoBite,Food & Beverage,Packaged Foods,Bengaluru,2018-11-09,2018,Series A,5000000.0,Accel Partners,,5.0
+558,QubitEats Private Limited,Food & Beverage,,Hyderabad,2018-11-09,2018,Seed,760000.0,"Indian Angel Network, matrix partners india, Y Combinator",,0.76
+559,RupeeBuzz Pvt Ltd,Consumer Internet,Classifieds,Mumbai,2018-11-09,2018,Series B,5500000.0,Chiratae Ventures,,5.5
+560,BharatDesk,SaaS,Dev Tools,Unknown,2018-11-11,2018,Series A,,Matrix Partners,,
+561,RupeeMove.com,logistics,Freight Marketplace,Bengaluru,2018-11-12,2018,Seed,1100000.0,matrix partners india; Mumbai Angels,,1.1
+562,bharathealth,Healthcare,Online Pharmacy,Mumbai,2018-11-13,2018,Series A,4000000.0,"Sequoia Capital, Nexus Venture Partners, blume ventures",,4.0
+563,BlipLend Pvt Ltd,FinTech,InsurTech,Noida,2018-11-15,2018,Seed,1400000.0,YCombinator,,1.4
+564,\xc2\xa0AmberPay,Financial Technology,Online Lending,Gurugram,2018-11-16,2018,Seed,830000.0,AngelList India,,0.83
+565,MangoSoft,Technology,Artificial Intelligence,Kolkata,2018-11-22,2018,Series B,,Kalaari Capital,,
+566,QUANTASHIP,Logistics,,New Delhi,2018-11-25,2018,Series D,78000000.0,"Lightspeed Ventures,Bessemer Venture Partners",,78.0
+567,AmberShop,E-Commerce,Furniture E-Commerce,Ahmedabad,2018-11-26,2018,Seed,350000.0,"Y Combinator, Blume Ventures, 500 Startups",,0.35
+568,DhanSocial Pvt Ltd,Consumer Internet,Content Platform,Hyderabad,2018-11-29,2018,Series B,26000000.0,"IDG Ventures India, Info Edge Ventures",,26.0
+569,MANGOBAZAAR,Unknown,Online Marketplace,Mumbai,2018-12-01,2018,Series A,7400000.0,Elevation Capital,,7.4
+570,YatriHaul,logistics,Freight Marketplace,Bengaluru,2018-12-02,2018,Series A,10000000.0,"Sequoia Capital, accel partners",Includes secondary sale,10.0
+571,\xc2\xa0PixelChat,Consumer Internet,Classifieds,Bengaluru,2018-12-04,2018,Seed,1300000.0,Sequoia Capital,,1.3
+572,vayuchat,Consumer Internet,Content Platform,Gurugram,2018-12-05,2018,Series D,120000000.0,"Warburg Pincus , Matrix Partners India , Softbank Group",,120.0
+573,LumiWallet Pvt Ltd,FinTech,Wealth Management,Mumbai,2018-12-08,2018,Series A,4200000.0,Undisclosed Investors,,4.2
+574,SuryaBazaar,E-Commerce,Grocery Delivery,New Delhi,2018-12-13,2018,Series A,20000000.0,,,20.0
+575,\xc2\xa0SaathRoam,Travel,Online Travel Agency,Gurugram,2018-12-13,2018,Seed,990000.0,"IAN,Mumbai Angels,Nexus Venture Partners,Matrix Partners",,0.99
+576,IkonRoam,travel,Hotel Booking,Kolkata,2018-12-17,2018,Angel,50000.0,"Mumbai Angels , Venture Catalysts",,0.05
+577,NexaSocial,Consumer Internet,Ride Hailing,New Delhi,2018-12-17,2018,Seed,690000.0,Lightspeed Venture Partners,Includes secondary sale,0.69
+578,RasaTech,Technology,Analytics,Bengaluru,2018-12-17,2018,Seed,2100000.0,"blume ventures, 500 startups, Indian Angel Network (IAN), AngelList India",Includes secondary sale,2.1
+579,UrbanMed,Healthcare,Telemedicine,Gurugram,2018-12-17,2018,Series D,110000000.0,"Tiger Global Management, General Atlantic and matrix partners india",,110.0
+580,harmonyfin,FinTech,Online Lending,Bengaluru,2018-12-18,2018,Series A,5000000.0,Nexus Venture Partners & Chiratae Ventures,,5.0
+581,DevaTech,Technology,Analytics,Bengaluru,2018-12-20,2018,Debt Funding,21000000.0,"InnoVen Capital, Trifecta Capital",,21.0
+582,PranaHealth,Healthcare,,Bengaluru,2018-12-21,2018,Seed,560000.0,"Lightspeed Venture Partners , 500 Startups, Sequoia Capital",,0.56
+583,RASAROAM,travel,Bus Ticketing,Bengaluru,2018-12-23,2018,Seed,1500000.0,"Indian Angel Network,500 Startups,Y Combinator",,1.5
+584,QuantaConnect,Consumer Internet,,Hyderabad,2018-12-24,2018,Series C,79000000.0,Undisclosed Investors,,79.0
+585,indusai,Unknown,Artificial Intelligence,Bengaluru,2018-12-25,2018,Series A,9500000.0,Kalaari Capital,,9.5
+586,\xc2\xa0SuryaGuru,EdTech,Skill Development,Mumbai,2018-12-26,2018,Series A,4100000.0,"accel partners,Lightspeed India Partners",,4.1
+587,AmberConnect.com,Consumer Internet,Classifieds,New Delhi,2018-12-28,2018,Series A,3600000.0,,,3.6
+588,gaticonnect,Consumer Internet,Social Network,Bengaluru,2018-12-28,2018,Seed,470000.0,"blume ventures, Mumbai Angels, Lightspeed Venture Partners",,0.47
+589,JugaadMart,E-Commerce,Online Marketplace,Bengaluru,2018-12-29,2018,Series A,,"Lightspeed India Partners, IDG Ventures India",,
+590,JugaadStack,SaaS,CRM Software,Pune,2018-12-29,2018,Series A,5400000.0,matrix partners india,,5.4
+591,LotusShip Pvt Ltd,Logistics & Supply Chain,Warehousing,Hyderabad,2018-12-29,2018,Series B,8300000.0,,,8.3
+592,WaveHealth,Healthcare,Fitness,Mumbai,2018-12-29,2018,Private Equity,4500000.0,"Warburg Pincus , Nexus Venture",,4.5
+593,KiraPay,FinTech,Online Lending,Gurugram,2019-01-05,2019,Series B,44000000.0,Tiger Global Management,,44.0
+594,devacart,E-Commerce,Fashion E-Commerce,New Delhi,2019-01-05,2019,Angel,190000.0,"YCombinator, Chiratae Ventures",,0.19
+595,EmberMed.com,Unknown,Online Pharmacy,Hyderabad,2019-01-07,2019,Series B,21000000.0,Chiratae Ventures; Info Edge India,,21.0
+596,FusionHealth,Healthcare,Fitness,Ahmedabad,2019-01-13,2019,Seed,240000.0,Matrix Partners,Follow on funding,0.24
+597,SuryaMart Pvt Ltd,E-Commerce,,Pune,2019-01-19,2019,Series A,5400000.0,Accel Partners ; IDG Ventures India ; Lightspeed Venture Partners,,5.4
+598,LumiConnect,Consumer Internet,Ride Hailing,Chennai,2019-01-21,2019,Series A,9200000.0,"Chiratae Ventures , Accel Partners India, Sequoia, Lightspeed Venture Partners",,9.2
+599,YatriFin.com,FinTech,Online Lending,Bengaluru,2019-01-26,2019,Series A,6900000.0,"Nexus Venture Partners, Accel Partners, Sequoia Capital",,6.9
+600,CobaltShop,E-Commerce,Grocery Delivery,Mumbai,2019-01-27,2019,Series A,25000000.0,Lightspeed; Matrix Partners India; IDG Ventures India,,25.0
+601,VayuDesk,SaaS,,Pune,2019-01-28,2019,Series A,4400000.0,Nexus Venture Partners and Chiratae Ventures,,4.4
+602,VayuEats,FoodTech,Food Delivery,Hyderabad,2019-02-01,2019,Seed,240000.0,Indian Angel Network (IAN); Y Combinator; AngelList India,,0.24
+603,BharatTech,Technology,IoT,Mumbai,2019-02-03,2019,Series A,8000000.0,Undisclosed Investors,Bridge round,8.0
+604,JugaadSoft,Technology,Artificial Intelligence,Bengaluru,2019-02-03,2019,Series A,,Kalaari Capitals,,
+605,NovaTiffin,Food & Beverage,Restaurant Tech,Mumbai,2019-02-04,2019,Seed,510000.0,"500 Startups, Indian Angel Network (IAN)",,0.51
+606,TrekSocial,Consumer Internet,,Noida,2019-02-07,2019,Debt Funding,20000000.0,"Trifecta Capital , Stride Ventures , Alteria Capital, InnoVen Capital",,20.0
+607,\xc2\xa0QubitDesk,Software as a Service,Marketing Automation,Mumbai,2019-02-10,2019,Angel,350000.0,IAN,,0.35
+608,blipshop,E-Commerce,Grocery Delivery,New Delhi,2019-02-10,2019,Angel,290000.0,"YCombinator, 500 Startups India, kalaari capital",,0.29
+609,blipshop,E-Commerce,Grocery Delivery,New Delhi,2019-02-10,2019,Angel,290000.0,"YCombinator, 500 Startups India, kalaari capital",,0.29
+610,fusioncart,E-Commerce,Online Marketplace,New Delhi,2019-02-10,2019,Series A,3600000.0,"Sequoia Capital, Accel Partners India, Helion Venture Partners",Includes secondary sale,3.6
+611,HarmonyHealth,Healthcare,Telemedicine,New Delhi,2019-02-12,2019,Series C,75000000.0,"Tiger Global Management, SoftBank Group, Sequoia Capital, NVP",,75.0
+612,AmberMart,E-Commerce,Furniture E-Commerce,Hyderabad,2019-02-17,2019,Seed,1200000.0,"Venture Catalysts , Nexus Venture Partners, YCombinator",,1.2
+613,QuantaFarm,Agri-tech,Farm Marketplace,Bengaluru,2019-02-17,2019,Series B,14000000.0,"Kalaari Capital, Sequoia Capital, Bessemer Venture Partners",,14.0
+614,TaraBuzz,Consumer Internet,Ride Hailing,Mumbai,2019-02-17,2019,Debt Funding,8700000.0,Alteria Capital,,8.7
+615,TrekStack Private Limited,Software as a Service,Marketing Automation,Mumbai,2019-02-17,2019,Seed,1000000.0,"YCombinator,Nexus Ventures Partners,Indian Angel Network",,1.0
+616,banyanspace,PropTech,,Gurugram,2019-02-18,2019,Angel,110000.0,500 Startups & blume ventures,,0.11
+617,YatriBazaar,E-Commerce,Grocery Delivery,Mumbai,2019-02-23,2019,Angel,170000.0,"Kalaari, y combinator",,0.17
+618,OrbitWallet Pvt Ltd,FinTech,Digital Payments,Bengaluru,2019-02-24,2019,Seed,1400000.0,Indian Angel Network,,1.4
+619,DhanWallet,FinTech,,Pune,2019-03-03,2019,Series B,19000000.0,,,19.0
+620,SuryaPay,FinTech,,Noida,2019-03-05,2019,Seed,2400000.0,Indian Angel Network,,2.4
+621,ZenSocial,Consumer Internet,Classifieds,Hyderabad,2019-03-05,2019,Seed,1400000.0,Undisclosed Investor,,1.4
+622,SuryaFin,FinTech,Online Lending,Mumbai,2019-03-09,2019,Series B,40000000.0,Blume Ventures,,40.0
+623,SaathScholar,EdTech,Skill Development,Chennai,2019-03-10,2019,Series A,4800000.0,"Accel Partners India, Sequoia Capital India",,4.8
+624,UdaanMed.com,Healthcare,Fitness,Bengaluru,2019-03-11,2019,Angel,170000.0,AngelList India,,0.17
+625,BanyanChat,Consumer Internet,Social Network,Bengaluru,2019-03-14,2019,Series A,8200000.0,Accel Partners,,8.2
+626,GangaSocial,Consumer Internet,Social Network,Kolkata,2019-03-14,2019,Series B,29000000.0,Tiger Global; Nexus Venture Partners,,29.0
+627,HARMONYHARVEST,Agritech,Precision Farming,Bengaluru,2019-03-14,2019,Series D,,Bessemer Venture Partners,,
+628,CobaltLabs,Technology,Artificial Intelligence,Mumbai,2019-03-16,2019,Series A,7000000.0,"Matrix Partners, Accel Partners",,7.0
+629,YatriOps,SaaS,Dev Tools,Noida,2019-03-18,2019,Series A,4500000.0,Kalaari Capital ; Matrix Partners India,Existing investors participated,4.5
+630,YatriBuzz Pvt Ltd,Consumer Internet,Social Network,Mumbai,2019-03-19,2019,Seed,3000000.0,"indian angel network, Venture Catalysts",Includes secondary sale,3.0
+631,QuantaNest,Real Estate,Co-working,New Delhi,2019-03-24,2019,Angel,140000.0,Chiratae Ventures,Bridge round,0.14
+632,SwiftCash,FinTech,Digital Payments,Gurugram,2019-03-28,2019,Series B,57000000.0,Nexus Venture Partners; Accel,,57.0
+633,ZenScholar,EdTech,Skill Development,Pune,2019-03-31,2019,Private Equity,52000000.0,"SoftBank Group, ChrysCapital",,52.0
+634,taramove,logistics,Last Mile Delivery,Bengaluru,2019-03-31,2019,Series A,4500000.0,Helion Venture Partners,,4.5
+635,TaraLabs,Technology,Artificial Intelligence,Noida,2019-04-07,2019,Series A,7600000.0,"SEQUOIA CAPITAL, Helion Venture Partners",,7.6
+636,SuryaDesk,SaaS,HR Software,Chennai,2019-04-11,2019,Debt Funding,3100000.0,Alteria Capital,,3.1
+637,GangaDesk,SaaS,,Bengaluru,2019-04-12,2019,Series B,,"Elevation Capital, Matrix Partners, Bessemer, Accel",,
+638,HarmonyConnect.com,Consumer Internet,Classifieds,Bengaluru,2019-04-15,2019,Series B,66000000.0,"Helion Venture Partners , NVP and SoftBank Group",,66.0
+639,ZealKrishi,Agritech,Farm Marketplace,Gurugram,2019-04-19,2019,Series B,22000000.0,accel partners,,22.0
+640,IndusHaul,Logistics,Freight Marketplace,Pune,2019-04-21,2019,Seed,1100000.0,Blume Ventures,,1.1
+641,SaathEats,Food & Beverage,Food Delivery,Mumbai,2019-04-21,2019,Seed,1000000.0,"Y Combinator,Indian Angel Network",,1.0
+642,TaraChat,Unknown,Content Platform,Mumbai,2019-04-23,2019,Seed,2700000.0,"500 Startups,Indian Angel Network",,2.7
+643,QubitShop,E-Commerce,Furniture E-Commerce,Noida,2019-04-25,2019,Series B,37000000.0,Undisclosed Investors,,37.0
+644,ChakraKart,E-Commerce,Grocery Delivery,Bengaluru,2019-04-26,2019,Seed,,"IAN, Blume Ventures, Y-Combinator",Existing investors participated,
+645,AaravHealth,Healthcare,Fitness,Pune,2019-04-28,2019,Private Equity,53000000.0,"tiger global management, Nexus Venture Partners",,53.0
+646,UrbanClass,EdTech,Online Tutoring,Bengaluru,2019-04-30,2019,Debt Funding,17000000.0,"InnoVen Capital , Alteria Capital, Trifecta Capital",,17.0
+647,HarmonyTrans,Logistics,Last Mile Delivery,New Delhi,2019-05-03,2019,Angel,,"Indian Angel Network , Mumbai Angels, Y Combinator",,
+648,HarmonyTrans,Logistics,Last Mile Delivery,New Delhi,2019-05-03,2019,Angel,,"Indian Angel Network , Mumbai Angels, Y Combinator",,
+649,PixelScholar,EdTech,,Bengaluru,2019-05-04,2019,Debt Funding,,Trifecta Capital ; InnoVen Capital; Stride Ventures,,
+650,PranaKart,E-Commerce,,Kolkata,2019-05-04,2019,Angel,290000.0,"Chiratae Ventures, Y Combinator, Venture Catalysts",,0.29
+651,IndusWallet,FinTech,Digital Payments,Bengaluru,2019-05-13,2019,Private Equity,130000000.0,General Atlantic,,130.0
+652,ZealKisan,Agritech,Farm Marketplace,Bengaluru,2019-05-13,2019,Series A,4000000.0,Matrix Partners India; IDG Ventures India; Chiratae Ventures ; Lightspeed,,4.0
+653,\xc2\xa0VistaCash,FinTech,Digital Payments,Bengaluru,2019-05-17,2019,Seed,4300000.0,"Indian Angel Network, Kalaari Capitals, Y Combinator",,4.3
+654,EchoTiffin,Food & Beverage,Restaurant Tech,Mumbai,2019-05-19,2019,Series A,7000000.0,Helion Venture Partners; Accel Partners; Kalaari Capitals; Sequoia Capital,,7.0
+655,JugaadCloud.com,SaaS,Dev Tools,Mumbai,2019-05-21,2019,Series A,6000000.0,Sequoia Capital,,6.0
+656,TrekScholar,EdTech,,Ahmedabad,2019-05-23,2019,Seed,500000.0,Indian Angel Network (IAN),,0.5
+657,\xc2\xa0KiraCure,Healthcare,,Hyderabad,2019-05-23,2019,Series A,12000000.0,Nexus Ventures Partners; Matrix Partners,,12.0
+658,saathmart,E-Commerce,Grocery Delivery,Unknown,2019-05-25,2019,Series B,11000000.0,"Accel Partners, Blume Ventures",,11.0
+659,BharatLearn,EdTech,Online Tutoring,Hyderabad,2019-05-30,2019,Series A,8700000.0,"accel partners, IDG Ventures India , Nexus Ventures Partners, Lightspeed Venture Partners",,8.7
+660,MangoCart,E-Commerce,Online Marketplace,Bengaluru,2019-05-31,2019,Series C,93000000.0,"SoftBank, Sequoia Capital, KKR",,93.0
+661,PixelTech,Technology,,Mumbai,2019-06-04,2019,Seed,1900000.0,"Mumbai Angels, Indian Angel Network",,1.9
+662,DhanOps Pvt Ltd,SaaS,,Bengaluru,2019-06-06,2019,Series A,27000000.0,"Matrix Partners India, Lightspeed Venture Partners",,27.0
+663,AmberBuzz,Unknown,Social Network,Gurugram,2019-06-08,2019,Series A,3800000.0,"Blume Ventures, IDG Ventures India",,3.8
+664,AmberBuzz,Unknown,Social Network,Gurugram,2019-06-08,2019,Series A,3800000.0,"Blume Ventures, IDG Ventures India",,3.8
+665,suryachat,Consumer Internet,Classifieds,Bengaluru,2019-06-09,2019,Seed,1800000.0,Blume Ventures,,1.8
+666,AmberLearn,Unknown,K-12 Learning,Mumbai,2019-06-12,2019,Debt Funding,5000000.0,"Alteria Capital, Stride Ventures , Trifecta Capital , InnoVen Capital",,5.0
+667,IkonConnect Private Limited,Consumer Internet,Classifieds,Gurugram,2019-06-14,2019,Series B,9500000.0,accel partners,,9.5
+668,QubitGuru Private Limited,EdTech,Online Tutoring,New Delhi,2019-06-15,2019,Series A,8500000.0,Sequoia Capital,,8.5
+669,DhanShip,Logistics,Warehousing,Mumbai,2019-06-17,2019,Series A,5000000.0,blume ventures; Accel Partners,,5.0
+670,KaveriMed,Unknown,Online Pharmacy,New Delhi,2019-06-17,2019,Seed,1100000.0,500startups,,1.1
+671,KiraCare,Healthcare,Online Pharmacy,Bengaluru,2019-06-17,2019,Series A,9300000.0,"Accel Partners, Matrix Partners India, Sequoia Capital, Info Edge",,9.3
+672,NexaWallet,FinTech,Online Lending,Mumbai,2019-06-17,2019,Series A,20000000.0,"Accel Partners India, Elevation, Kalaari Capital",,20.0
+673,NovaLabs,Technology,IoT,Gurugram,2019-06-17,2019,Series A,2600000.0,"Sequoia Capital , Lightspeed Venture Partners, matrix partners india, Accel Partners",,2.6
+674,ZenCare,Healthcare,Diagnostics,Hyderabad,2019-06-19,2019,Seed,980000.0,Venture Catalysts,Follow on funding,0.98
+675,AaravChat,Consumer Internet,Ride Hailing,Bengaluru,2019-06-23,2019,Seed,900000.0,"Y Combinator, Indian Angel Network",Follow on funding,0.9
+676,BharatHomes,Real Estate,,Mumbai,2019-07-05,2019,Series A,19000000.0,accel partners,,19.0
+677,AmberHomes,Real Estate,Property Portal,Bengaluru,2019-07-06,2019,Angel,55000.0,Kalaari Capitals,,0.055
+678,VayuHealth,Healthcare,Telemedicine,Bengaluru,2019-07-07,2019,Series B,14000000.0,"Norwest Venture Partners, Blume Ventures, Accel Partners and Bessemer Venture Partners",,14.0
+679,NovaCare,Healthcare,Online Pharmacy,Gurugram,2019-07-08,2019,Series A,3300000.0,"Nexus Ventures Partners, Sequoia",,3.3
+680,SwiftShop,E-Commerce,Fashion E-Commerce,Hyderabad,2019-07-08,2019,Series C,130000000.0,"Matrix Partners India, Accel, Lightspeed Venture Partners",,130.0
+681,SwiftShop,E-Commerce,Fashion E-Commerce,Hyderabad,2019-07-08,2019,Series C,130000000.0,"Matrix Partners India, Accel, Lightspeed Venture Partners",,130.0
+682,industrans,Logistics,Fleet Management,Bengaluru,2019-07-10,2019,Seed,3000000.0,500 Startups,,3.0
+683,VistaLabs,Technology,Cyber Security,Bengaluru,2019-07-13,2019,Seed,1200000.0,"Lightspeed Venture Partners, IAN, AngelList India and Venture Catalysts",,1.2
+684,VayuDesk,SaaS,Marketing Automation,Pune,2019-07-16,2019,Series B,42000000.0,"Tiger Global,Sequoia Capital",,42.0
+685,EmberTrans,logistics,,Bengaluru,2019-07-19,2019,Angel,190000.0,"YCombinator, IAN",Bridge round,0.19
+686,EmberTrans,logistics,,Bengaluru,2019-07-19,2019,Angel,190000.0,"YCombinator, IAN",Bridge round,0.19
+687,EmberCure,Healthcare,Online Pharmacy,Pune,2019-07-20,2019,Angel,180000.0,"Y Combinator,Indian Angel Network ,Mumbai Angels,Venture Catalysts",,0.18
+688,OptiTiffin,Food & Beverage,,Pune,2019-07-22,2019,Series A,5400000.0,"Kalaari Capital , Accel Partners",,5.4
+689,AaravHaul,Logistics,Last Mile Delivery,New Delhi,2019-07-24,2019,Series B,,"Info Edge Ventures , Accel Partners",,
+690,SaathRoam,Travel,Online Travel Agency,Gurugram,2019-07-28,2019,Series A,3600000.0,"Lightspeed Venture Partners, Accel Partners and Blume Venture",,3.6
+691,\xc2\xa0UrbanFin,FinTech,Digital Payments,Gurugram,2019-07-28,2019,Series A,,Matrix Partners India,,
+692,KaveriChat,Consumer Internet,Classifieds,Bengaluru,2019-07-29,2019,Series A,3100000.0,IDG Ventures India,,3.1
+693,BanyanCash Pvt Ltd,FinTech,Online Lending,Hyderabad,2019-07-30,2019,Series B,42000000.0,"Info Edge Ventures , Sequoia Capital, Norwest Venture Partners , Lightspeed Venture Partners",,42.0
+694,TaraSoft,Technology,Artificial Intelligence,Bengaluru,2019-08-02,2019,Seed,620000.0,"Y Combinator, Sequoia Capital",,0.62
+695,MangoWallet,FinTech,Wealth Management,New Delhi,2019-08-05,2019,Private Equity,41000000.0,"Bessemer Venture Partners, Softbank, Tiger Global Management and Nexus Venture Partners",,41.0
+696,BlipWallet,FinTech,Wealth Management,Hyderabad,2019-08-07,2019,Series A,4100000.0,,,4.1
+697,KaveriCart,E-Commerce,,Gurugram,2019-08-08,2019,Series A,8300000.0,Elevation Capital,,8.3
+698,JugaadSoft,Technology,Artificial Intelligence,Bengaluru,2019-08-11,2019,Series B,,SoftBank Group and Nexus Venture Partners,,
+699,KAVERITECH,Technology,,Bengaluru,2019-08-18,2019,Seed,390000.0,"Indian Angel Network, Blume Ventures",,0.39
+700,HarmonyFin,FinTech,Online Lending,Bengaluru,2019-08-21,2019,Series B,32000000.0,Accel Partners; Lightspeed; Tiger Global Management; Chiratae Ventures,,32.0
+701,HarmonyFin,FinTech,Online Lending,Bengaluru,2019-08-21,2019,Series B,32000000.0,Accel Partners; Lightspeed; Tiger Global Management; Chiratae Ventures,,32.0
+702,NexaKart,E-Commerce,Fashion E-Commerce,Mumbai,2019-08-22,2019,Series C,65000000.0,ChrysCapital,,65.0
+703,NexaSocial,Consumer Internet,Ride Hailing,New Delhi,2019-08-22,2019,Series A,6100000.0,Nexus Ventures Partners & Accel Partners,,6.1
+704,QuantaHealth,Healthcare,Telemedicine,Mumbai,2019-08-23,2019,Series A,13000000.0,Sequoia Capital India; Accel Partners,,13.0
+705,BharatConnect Private Limited,Consumer Internet,Classifieds,Bengaluru,2019-08-26,2019,Seed,380000.0,Undisclosed Investor,,0.38
+706,PixelChat,Consumer Internet,Classifieds,Bengaluru,2019-08-26,2019,Series A,,Elevation Capital,,
+707,PixelChat,Consumer Internet,Classifieds,Bengaluru,2019-08-26,2019,Series A,,Elevation Capital,,
+708,MeruPay,FinTech,InsurTech,Gurugram,2019-08-30,2019,Series B,24000000.0,Lightspeed Venture Partners,,24.0
+709,KiraChat,Consumer Internet,Social Network,Bengaluru,2019-09-04,2019,Series A,,,,
+710,QuantaNest Private Limited,Real Estate,Co-working,New Delhi,2019-09-04,2019,Seed,660000.0,"Venture Catalysts , Chiratae Ventures , Indian Angel Network",,0.66
+711,HarmonyHomes.com,Real Estate,Property Portal,Pune,2019-09-05,2019,Series A,,Accel Partners and Elevation Capital,,
+712,RasaHealth,Healthcare,Diagnostics,Pune,2019-09-06,2019,Series B,17000000.0,"Matrix Partners India , Info Edge Ventures",,17.0
+713,OrbitTrans,Logistics,Warehousing,Unknown,2019-09-07,2019,Series C,130000000.0,KKR,,130.0
+714,SwiftAI,Technology,Cyber Security,Ahmedabad,2019-09-07,2019,Series B,16000000.0,IDG Ventures India,,16.0
+715,qubitdesk,SaaS,Marketing Automation,Unknown,2019-09-07,2019,Seed,690000.0,Indian Angel Network,,0.69
+716,KiraBazaar Private Limited,E-Commerce,Online Marketplace,Chennai,2019-09-10,2019,Angel,420000.0,Y-Combinator,,0.42
+717,HexaPay,FinTech,,Bengaluru,2019-09-13,2019,Series C,46000000.0,"SoftBank, Steadview Capital , Matrix Partners India",,46.0
+718,KaveriTiffin,Food & Beverage,,Mumbai,2019-09-16,2019,Seed,610000.0,"Venture Catalysts , Indian Angel Network, 500 Startups , AngelList India",,0.61
+719,GangaSocial,Consumer Internet,,Kolkata,2019-09-21,2019,Debt Funding,16000000.0,"Alteria Capital, Trifecta Capital , InnoVen Capital",,16.0
+720,BharatCart,E-Commerce,,Bengaluru,2019-09-22,2019,Series A,4900000.0,"Elevation Capital, Lightspeed",,4.9
+721,BanyanLabs,Technology,IoT,Hyderabad,2019-09-24,2019,Series A,5200000.0,"Matrix Partners India, Lightspeed Venture Partners",,5.2
+722,SaathWallet,FinTech,InsurTech,Mumbai,2019-09-25,2019,Angel,180000.0,IAN; 500 Startups,,0.18
+723,QuantaCare,Healthcare,Online Pharmacy,Mumbai,2019-09-26,2019,Angel,140000.0,"Y Combinator, Indian Angel Network",,0.14
+724,UdaanSpace,real estate,Property Portal,Kolkata,2019-09-27,2019,Series A,4600000.0,"Elevation Capital, Sequoia Capital India",,4.6
+725,UdaanClass,EdTech,Test Preparation,Noida,2019-10-02,2019,Series B,14000000.0,"accel partners, Blume Ventures, IDG Ventures India",,14.0
+726,VistaScholar,EdTech,Online Tutoring,Bengaluru,2019-10-06,2019,Series A,3900000.0,"Accel Partners,SEQUOIA CAPITAL",,3.9
+727,QubitKart,E-Commerce,Fashion E-Commerce,Bengaluru,2019-10-07,2019,Series A,4700000.0,"Lightspeed India Partners, Accel Partners, Elevation",,4.7
+728,IndusHaul,Logistics,,Pune,2019-10-08,2019,Series A,,Lightspeed Venture Partners & sequoia capital,,
+729,\xc2\xa0JugaadMove,logistics,Fleet Management,Mumbai,2019-10-12,2019,Series A,5800000.0,"sequoia capital, Accel Partners India",,5.8
+730,JugaadStack Private Limited,SaaS,CRM Software,Pune,2019-10-16,2019,Series B,26000000.0,Kalaari Capital,Existing investors participated,26.0
+731,UrbanBuzz,Consumer Internet,Social Network,Mumbai,2019-10-16,2019,Series A,11000000.0,Accel Partners ; Kalaari; Sequoia Capital; SAIF Partners,,11.0
+732,WaveMove,Logistics & Supply Chain,,Hyderabad,2019-10-22,2019,Series B,,"Nexus Ventures Partners, Lightspeed Venture Partners",,
+733,RupeeFin Pvt Ltd,FinTech,InsurTech,Bengaluru,2019-10-23,2019,Private Equity,58000000.0,Bessemer Venture Partners,,58.0
+734,GatiConnect.com,Consumer Internet,Social Network,Bengaluru,2019-10-24,2019,Debt Funding,3600000.0,"Trifecta Capital,InnoVen Capital",,3.6
+735,BharatTech Pvt Ltd,Unknown,IoT,Mumbai,2019-10-27,2019,Series B,28000000.0,,,28.0
+736,SAATHSCHOLAR,EdTech,Skill Development,Chennai,2019-10-27,2019,Series B,18000000.0,"Lightspeed Venture Partners, Accel Partners, Sequoia Capital",,18.0
+737,SaathKisan,AgriTech,,Chennai,2019-10-29,2019,Seed,3100000.0,"Y Combinator, Accel Partners India",,3.1
+738,BharatDesk,SaaS,Dev Tools,Unknown,2019-10-31,2019,Debt Funding,18000000.0,"Stride Ventures , InnoVen Capital",,18.0
+739,PixelFin,FinTech,Online Lending,New Delhi,2019-11-02,2019,Series C,57000000.0,Tiger Global Management and chryscapital,,57.0
+740,TrekShip,Logistics & Supply Chain,Freight Marketplace,Bengaluru,2019-11-02,2019,Angel,350000.0,AngelList India & Indian Angel Network,,0.35
+741,PranaHealth,Healthcare,Fitness,Bengaluru,2019-11-07,2019,Series A,3500000.0,Accel Partners; Matrix Partners India,Existing investors participated,3.5
+742,JugaadKart,E-Commerce,Grocery Delivery,Ahmedabad,2019-11-08,2019,Series C,170000000.0,Tiger Global Management and SoftBank Group,,170.0
+743,BLIPSTACK,SaaS,HR Software,Pune,2019-11-09,2019,Angel,250000.0,,,0.25
+744,ECHOCONNECT,Consumer Internet,Content Platform,Hyderabad,2019-11-11,2019,Angel,140000.0,Venture Catalysts,,0.14
+745,PixelAI,Technology,,Bengaluru,2019-11-13,2019,Series B,42000000.0,sequoia capital,,42.0
+746,OrbitHealth,Healthcare,Diagnostics,Mumbai,2019-11-16,2019,Series A,13000000.0,"Accel Partners , IDG Ventures India, Kalaari Capital, Elevation Capital",,13.0
+747,OrbitLend,Unknown,Wealth Management,Mumbai,2019-11-17,2019,Series A,11000000.0,"Accel Partners, Matrix Partners India",,11.0
+748,UrbanTrip,Travel Tech,Bus Ticketing,Gurugram,2019-11-24,2019,Debt Funding,12000000.0,InnoVen Capital,Includes secondary sale,12.0
+749,VAYUEATS,Food & Beverage,Food Delivery,Hyderabad,2019-11-27,2019,Series A,7900000.0,Elevation Capital; IDG Ventures India,,7.9
+750,VedaPay,FinTech,Online Lending,Mumbai,2019-11-28,2019,Seed,2000000.0,"Venture Catalysts, accel partners",,2.0
+751,FusionChat,Consumer Internet,Classifieds,Gurugram,2019-11-29,2019,Debt Funding,,"Trifecta Capital , InnoVen Capital",,
+752,WaveShop.com,E-Commerce,Grocery Delivery,Pune,2019-11-29,2019,Series A,13000000.0,Blume Ventures,,13.0
+753,GangaDesk,SaaS,Dev Tools,Bengaluru,2019-12-03,2019,Debt Funding,5400000.0,Trifecta Capital,,5.4
+754,YatriMove,logistics,Freight Marketplace,Bengaluru,2019-12-03,2019,Series A,6100000.0,"Info Edge, Matrix Partners India",,6.1
+755,HarmonyHealth.com,Healthcare,Telemedicine,Unknown,2019-12-04,2019,Debt Funding,7400000.0,Trifecta Capital ; Alteria Capital; InnoVen Capital,,7.4
+756,CobaltSocial,Consumer Internet,Social Network,Bengaluru,2019-12-05,2019,Debt Funding,9500000.0,"Trifecta Capital, Stride Ventures , InnoVen Capital",,9.5
+757,CobaltSocial,Consumer Internet,Social Network,Bengaluru,2019-12-05,2019,Debt Funding,9500000.0,"Trifecta Capital, Stride Ventures , InnoVen Capital",,9.5
+758,DhanHaul,Logistics,Freight Marketplace,Pune,2019-12-05,2019,Series A,8400000.0,"Accel Partners, Lightspeed Venture Partners, Chiratae Ventures",,8.4
+759,GatiSpace,Real Estate,Co-working,Pune,2019-12-05,2019,Series A,3800000.0,"Blume Ventures, Matrix Partners India, Sequoia Capital",,3.8
+760,TiltKart,E-Commerce,Online Marketplace,Noida,2019-12-08,2019,Series B,29000000.0,idg ventures india; Softbank Group,Follow on funding,29.0
+761,GangaBazaar,E-Commerce,Furniture E-Commerce,Chennai,2019-12-09,2019,Seed,2000000.0,lightspeed venture partners,Includes secondary sale,2.0
+762,RupeeEats Private Limited,food & beverage,Restaurant Tech,Bengaluru,2019-12-10,2019,Series C,57000000.0,Undisclosed Investors,Follow on funding,57.0
+763,OrbitCare.com,Unknown,Diagnostics,Gurugram,2019-12-16,2019,Series C,51000000.0,"matrix partners india, SoftBank Group",,51.0
+764,BlipLend,FinTech,InsurTech,Noida,2019-12-18,2019,Series A,5800000.0,"Info Edge India, IDG Ventures India , Chiratae Ventures, Sequoia Capital",,5.8
+765,FusionConnect,Consumer Internet,Social Network,Bengaluru,2019-12-19,2019,Series D,140000000.0,"KKR,Tiger Global",,140.0
+766,DevaCash,FinTech,Online Lending,Unknown,2019-12-21,2019,Seed,1000000.0,"Sequoia Capital , Mumbai Angels",Bridge round,1.0
+767,GangaKart,E-Commerce,Online Marketplace,Mumbai,2019-12-23,2019,Series A,18000000.0,Lightspeed India Partners; Sequoia Capital; Accel Partners; Info Edge Ventures,,18.0
+768,YatriHaul,Logistics,Freight Marketplace,Bengaluru,2019-12-23,2019,Series B,14000000.0,"accel partners, Tiger Global, Blume Venture",,14.0
+769,BanyanScholar,EdTech,Test Preparation,Gurugram,2019-12-26,2019,Seed,320000.0,"Accel Partners, Indian Angel Network, Mumbai Angels",,0.32
+770,SuryaDesk,Unknown,HR Software,Chennai,2019-12-27,2019,Seed,1200000.0,Chiratae Ventures,,1.2
+771,RupeeCash,FinTech,Digital Payments,Gurugram,2019-12-31,2019,Series A,6100000.0,,,6.1
+772,WAVESOCIAL,Consumer Internet,Ride Hailing,Bengaluru,2020-01-06,2020,Series A,3000000.0,"Helion Venture Partners, Nexus Venture Partners",,3.0
+773,EMBERTRANS,Logistics,Fleet Management,Bengaluru,2020-01-07,2020,Seed,250000.0,"YCombinator, matrix partners india and Blume Ventures",,0.25
+774,LotusShip Pvt Ltd,Logistics & Supply Chain,Warehousing,Hyderabad,2020-01-07,2020,Series C,28000000.0,"Tiger Global Management, SoftBank Group",,28.0
+775,NexaTrans,Logistics,Fleet Management,Bengaluru,2020-01-09,2020,Series A,3700000.0,"Sequoia Capital, Accel Partners , Nexus Ventures Partners",,3.7
+776,SwiftConnect,Consumer Internet,,Mumbai,2020-01-10,2020,Series B,14000000.0,Helion Venture Partners; SEQUOIA CAPITAL; Accel Partners,Includes secondary sale,14.0
+777,vedachat,Consumer Internet,Content Platform,Bengaluru,2020-01-12,2020,Seed,870000.0,Sequoia Capital,,0.87
+778,RupeeMove,logistics,Freight Marketplace,Bengaluru,2020-01-15,2020,Series A,7200000.0,"Lightspeed Venture Partners, Info Edge Ventures, accel partners",,7.2
+779,DevaTech,Technology,Analytics,Bengaluru,2020-01-21,2020,Private Equity,21000000.0,"General Atlantic , Accel Partners",,21.0
+780,DevaChef,Food & Beverage,,Mumbai,2020-02-02,2020,Series B,21000000.0,"Matrix Partners, Nexus Venture Partners, Sequoia Capital",,21.0
+781,MangoBite,Food & Beverage,Packaged Foods,Bengaluru,2020-02-04,2020,Series B,6200000.0,"Matrix Partners India, Accel Partners, Helion Venture Partners , IDG Ventures India",Existing investors participated,6.2
+782,QubitEats,FoodTech,Cloud Kitchen,Hyderabad,2020-02-16,2020,Series A,2300000.0,Kalaari Capitals and Accel Partners India,,2.3
+783,HexaBazaar,E-Commerce,Fashion E-Commerce,Pune,2020-02-17,2020,Series A,5200000.0,Lightspeed Venture Partners,,5.2
+784,TrekSocial,Consumer Internet,Classifieds,Noida,2020-02-18,2020,Series B,91000000.0,"Elevation Capital, Lightspeed, Helion Venture Partners , Sequoia Capital",,91.0
+785,GangaHarvest,AgriTech,Precision Farming,Bengaluru,2020-02-22,2020,Series A,2600000.0,Sequoia Capital,,2.6
+786,TrekScholar,EdTech,K-12 Learning,Ahmedabad,2020-02-23,2020,Series A,2200000.0,Undisclosed Investors,,2.2
+787,KaveriChat,Consumer Internet,Classifieds,Unknown,2020-02-24,2020,Series B,12000000.0,Sequoia Capital,,12.0
+788,KaveriChat,Consumer Internet,Classifieds,Unknown,2020-02-24,2020,Series B,12000000.0,Sequoia Capital,,12.0
+789,SwiftCash,FinTech,,Unknown,2020-02-25,2020,Series C,67000000.0,"Lightspeed Venture Partners, Norwest Venture Partners",,67.0
+790,SuryaWallet,FinTech,Wealth Management,Chennai,2020-03-01,2020,Series A,3500000.0,Accel Partners,,3.5
+791,HexaFin,FinTech,Online Lending,New Delhi,2020-03-08,2020,Seed,1400000.0,IAN; AngelList India; Mumbai Angels,,1.4
+792,AmberMart,E-Commerce,Furniture E-Commerce,Hyderabad,2020-03-12,2020,Series A,9900000.0,Nexus Venture Partners,,9.9
+793,BlipShop,E-Commerce,Grocery Delivery,New Delhi,2020-03-12,2020,Seed,1300000.0,"Y Combinator, Chiratae Ventures",,1.3
+794,DhanKisan.com,Agritech,Farm Marketplace,New Delhi,2020-03-13,2020,Series A,6500000.0,"Nexus Ventures Partners, Info Edge Ventures and Accel Partners",,6.5
+795,BHARATCART,E-Commerce,Online Marketplace,Bengaluru,2020-03-14,2020,Series B,25000000.0,Sequoia Capital; Accel Partners; Info Edge India,,25.0
+796,EmberSpace.com,real estate,Home Rentals,Bengaluru,2020-03-16,2020,Seed,350000.0,"AngelList India, Accel Partners",,0.35
+797,KiraPay,Financial Technology,Online Lending,Gurugram,2020-03-17,2020,Series C,,Nexus Ventures Partners,,
+798,BharatHomes,Real Estate,Co-working,Mumbai,2020-03-19,2020,Series B,11000000.0,Bessemer Venture Partners; Norwest,,11.0
+799,PixelTech Private Limited,Technology,Artificial Intelligence,Mumbai,2020-03-21,2020,Series A,8600000.0,Undisclosed Investors,,8.6
+800,ZenAI,Technology,IoT,Pune,2020-03-22,2020,Angel,,Indian Angel Network; Chiratae Ventures,,
+801,DhanWallet,FinTech,InsurTech,Pune,2020-03-23,2020,Series C,43000000.0,Tiger Global Management,,43.0
+802,SuryaGuru,EdTech,Skill Development,Mumbai,2020-03-24,2020,Series B,23000000.0,"Lightspeed, Chiratae Ventures, blume ventures",,23.0
+803,emberarena,gaming,eSports,Bengaluru,2020-03-28,2020,Angel,160000.0,"Blume Ventures, Venture Catalysts",,0.16
+804,AARAVHAUL,Logistics,Last Mile Delivery,New Delhi,2020-03-29,2020,Private Equity,160000000.0,"Sequoia Capital India,tiger global management",,160.0
+805,IndusBazaar,Unknown,,Hyderabad,2020-04-03,2020,Angel,,Kalaari Capital,,
+806,DevaCare Pvt Ltd,Healthcare,Online Pharmacy,Kolkata,2020-04-05,2020,Series C,61000000.0,,Bridge round,61.0
+807,KiraWallet,FinTech,Digital Payments,Unknown,2020-04-07,2020,Seed,1600000.0,"indian angel network, Lightspeed Venture Partners",,1.6
+808,VistaCash,FinTech,Digital Payments,Bengaluru,2020-04-08,2020,Series A,8800000.0,accel partners; Info Edge Ventures,,8.8
+809,lumisocial,Unknown,Classifieds,Bengaluru,2020-04-09,2020,Series C,56000000.0,,Includes secondary sale,56.0
+810,DevaScholar,Education Technology,,Mumbai,2020-04-16,2020,Series B,,Nexus Venture Partners & Chiratae Ventures,,
+811,LotusVoyage,Travel,Online Travel Agency,Bengaluru,2020-04-18,2020,Series A,,"Nexus Venture Partners, Kalaari Capital",,
+812,SwiftGuru,EdTech,Skill Development,Bengaluru,2020-04-18,2020,Seed,,Venture Catalysts,Follow on funding,
+813,BanyanBazaar,E-Commerce,Furniture E-Commerce,Hyderabad,2020-04-20,2020,Series C,75000000.0,"General Atlantic, NVP, Lightspeed Venture Partners, KKR",Follow on funding,75.0
+814,UdaanMed Pvt Ltd,Healthcare,Fitness,Bengaluru,2020-04-21,2020,Seed,350000.0,Chiratae Ventures ; Y Combinator; 500 Startups,,0.35
+815,INDUSKART,Unknown,Online Marketplace,Gurugram,2020-04-29,2020,Series B,16000000.0,"Accel Partners, Sequoia Capital, Chiratae Ventures",,16.0
+816,LumiConnect Pvt Ltd,Consumer Internet,Ride Hailing,Chennai,2020-04-29,2020,Series B,21000000.0,,Bridge round,21.0
+817,SuryaFin,FinTech,Online Lending,Mumbai,2020-04-30,2020,Series C,,Warburg Pincus,,
+818,zealkrishi,agritech,Farm Marketplace,Gurugram,2020-04-30,2020,Series C,,Bessemer Venture Partners,,
+819,FusionChat.com,Consumer Internet,Classifieds,Gurugram,2020-05-10,2020,Series D,180000000.0,,,180.0
+820,KaveriMed,Healthcare,Online Pharmacy,New Delhi,2020-05-12,2020,Series A,3200000.0,SAIF Partners; Accel; Lightspeed Ventures; Helion Venture Partners,,3.2
+821,BharatMart Private Limited,E-Commerce,Furniture E-Commerce,Pune,2020-05-13,2020,Series B,31000000.0,chiratae ventures,Includes secondary sale,31.0
+822,VayuDesk,SaaS,Marketing Automation,Pune,2020-05-17,2020,Debt Funding,6800000.0,Trifecta Capital,,6.8
+823,DhanShip,Logistics,,Mumbai,2020-05-22,2020,Series B,28000000.0,"Info Edge Ventures,accel partners",,28.0
+824,BanyanSoft,Unknown,,Mumbai,2020-05-23,2020,Series A,3000000.0,Sequoia and Lightspeed Ventures,,3.0
+825,TaraChat,Consumer Internet,Content Platform,Mumbai,2020-05-25,2020,Series A,6400000.0,IDG Ventures India,,6.4
+826,KiraChat,Consumer Internet,Social Network,Bengaluru,2020-05-31,2020,Series B,11000000.0,"Nexus Venture Partners, Lightspeed Venture Partners and Chiratae Ventures",,11.0
+827,AmberGuru,EdTech,Test Preparation,Gurugram,2020-06-03,2020,Angel,,Blume Ventures,Follow on funding,
+828,NovaTiffin,FoodTech,Restaurant Tech,Mumbai,2020-06-09,2020,Series A,4300000.0,,,4.3
+829,BharatDesk,SaaS,Dev Tools,Ahmedabad,2020-06-10,2020,Series B,9100000.0,"IDG Ventures India, Bessemer Venture",,9.1
+830,LotusTech,Technology,,Gurugram,2020-06-12,2020,Series B,21000000.0,Norwest Venture Partners,,21.0
+831,AaravKart,E-Commerce,Grocery Delivery,Mumbai,2020-06-20,2020,Series B,19000000.0,"SAIF Partners, softbank group, Accel Partners, Matrix Partners India",,19.0
+832,PixelScholar,EdTech,Online Tutoring,Bengaluru,2020-06-24,2020,Private Equity,140000000.0,Undisclosed Investors,,140.0
+833,SaathKisan,Agritech,Farm Marketplace,Chennai,2020-06-24,2020,Series A,,Matrix Partners India; Accel Partners India,,
+834,VayuRoam,Travel,Online Travel Agency,Bengaluru,2020-06-25,2020,Series A,3300000.0,"Accel Partners ,Matrix Partners India",,3.3
+835,ZenStack Private Limited,SaaS,,Hyderabad,2020-06-25,2020,Series A,5900000.0,Nexus Venture Partners,,5.9
+836,ZenSocial.com,Consumer Internet,Classifieds,Hyderabad,2020-07-04,2020,Series A,15000000.0,Sequoia Capital and Accel Partners,,15.0
+837,BanyanSocial,Consumer Internet,Ride Hailing,Bengaluru,2020-07-05,2020,Series A,10000000.0,Accel Partners,,10.0
+838,\xc2\xa0OptiScholar,EdTech,,Unknown,2020-07-09,2020,Seed,1100000.0,"Y Combinator,Nexus Venture Partners",,1.1
+839,induspay,FinTech,InsurTech,Gurugram,2020-07-09,2020,Series B,29000000.0,"Norwest Venture Partners, Blume Venture, Lightspeed Venture Partners",,29.0
+840,SaathScholar,EdTech,Skill Development,Chennai,2020-07-11,2020,Debt Funding,11000000.0,"Alteria Capital, InnoVen Capital",,11.0
+841,QuantaNest,Real Estate,Co-working,New Delhi,2020-07-14,2020,Series A,8100000.0,"Kalaari Capital, IDG Ventures India, Chiratae Ventures, Matrix Partners India",Follow on funding,8.1
+842,SaathSoft,Technology,Analytics,Ahmedabad,2020-07-19,2020,Seed,410000.0,,,0.41
+843,KiraCure Pvt Ltd,Healthcare,,Hyderabad,2020-07-26,2020,Series B,17000000.0,"Lightspeed Venture Partners, Norwest Venture Partners, accel partners",,17.0
+844,OrbitCare,Healthcare,Diagnostics,Gurugram,2020-07-26,2020,Series D,95000000.0,Steadview Capital,,95.0
+845,SuryaBazaar,E-Commerce,Grocery Delivery,New Delhi,2020-07-27,2020,Series B,30000000.0,Helion Venture Partners,,30.0
+846,AmberClass,EdTech,,Mumbai,2020-07-28,2020,Seed,540000.0,Y Combinator,,0.54
+847,OptiHomes,Real Estate,Co-working,Gurugram,2020-07-30,2020,Series B,7500000.0,"SoftBank Group, Info Edge Ventures, accel partners and Norwest",,7.5
+848,KaveriCart,E-Commerce,Online Marketplace,Gurugram,2020-08-01,2020,Series B,33000000.0,Sequoia Capital and Helion Venture Partners,,33.0
+849,MangoChef.com,Food & Beverage,Food Delivery,Bengaluru,2020-08-04,2020,Series A,,"Nexus Venture Partners, Kalaari Capital",Bridge round,
+850,VedaCare.com,Healthcare,Online Pharmacy,Bengaluru,2020-08-05,2020,Series A,4100000.0,Accel Partners India,,4.1
+851,\xc2\xa0VedaTech,Unknown,Artificial Intelligence,Bengaluru,2020-08-09,2020,Series A,9800000.0,"Accel Partners, Nexus Venture, sequoia capital",,9.8
+852,VistaScholar,EdTech,Online Tutoring,Bengaluru,2020-08-20,2020,Series B,6600000.0,,,6.6
+853,JugaadMove,Logistics,Fleet Management,Mumbai,2020-08-22,2020,Series B,8000000.0,"Nexus Venture, Chiratae Ventures , Accel Partners",,8.0
+854,WaveScholar,EdTech,Skill Development,Bengaluru,2020-08-22,2020,Angel,140000.0,Indian Angel Network & Chiratae Ventures,,0.14
+855,INDUSHAUL,logistics,Freight Marketplace,Pune,2020-08-29,2020,Series B,24000000.0,Sequoia Capital,,24.0
+856,BharatCart,E-Commerce,Online Marketplace,Bengaluru,2020-08-31,2020,Series C,87000000.0,KKR,,87.0
+857,SwiftCash Pvt Ltd,FinTech,Digital Payments,Gurugram,2020-09-04,2020,Private Equity,160000000.0,"Steadview Capital , Matrix Partners India",,160.0
+858,SwiftConnect,Consumer Internet,Content Platform,Mumbai,2020-09-07,2020,Series C,50000000.0,Elevation Capital,Includes secondary sale,50.0
+859,SwiftConnect,Consumer Internet,Content Platform,Mumbai,2020-09-07,2020,Series C,50000000.0,Elevation Capital,Includes secondary sale,50.0
+860,ZenAI,Technology,IoT,Pune,2020-09-07,2020,Seed,250000.0,"Chiratae Ventures , Kalaari Capital, Y Combinator",,0.25
+861,BharatHealth,Healthcare,Online Pharmacy,Mumbai,2020-09-09,2020,Series B,,"Accel Partners , Matrix Partners India, Lightspeed India Partners",Existing investors participated,
+862,ZenCare,Healthcare,Diagnostics,Unknown,2020-09-11,2020,Series A,2400000.0,IDG Ventures India,,2.4
+863,MangoGuru,EdTech,Test Preparation,Ahmedabad,2020-09-20,2020,Series C,120000000.0,sequoia capital,,120.0
+864,HarmonyHomes,real estate,Property Portal,Unknown,2020-09-22,2020,Series B,16000000.0,"Lightspeed Venture Partners, info edge ventures, Kalaari Capital, Accel Partners",,16.0
+865,KiraMart.com,E-Commerce,Fashion E-Commerce,Bengaluru,2020-09-23,2020,Series A,7600000.0,"accel partners, Nexus Ventures Partners",,7.6
+866,SuryaScholar,EdTech,,Noida,2020-09-24,2020,Angel,240000.0,"Mumbai Angels , 500 Startups",,0.24
+867,VayuHealth Pvt Ltd,Healthcare,Telemedicine,Bengaluru,2020-09-26,2020,Series C,26000000.0,"Softbank, Bessemer Venture Partners, Tiger Global Management",,26.0
+868,TARAMART,E-Commerce,Online Marketplace,Hyderabad,2020-09-27,2020,Series A,4800000.0,"Accel, IDG Ventures India, Elevation",,4.8
+869,DhanClass,EdTech,K-12 Learning,Mumbai,2020-10-01,2020,Series A,4400000.0,Elevation Capital,,4.4
+870,BharatRoam,Travel,,Mumbai,2020-10-02,2020,Series B,14000000.0,Accel Partners,,14.0
+871,SwiftGuru Pvt Ltd,Education Technology,Skill Development,Bengaluru,2020-10-04,2020,Series A,,Accel,,
+872,SwiftGuru Pvt Ltd,Education Technology,Skill Development,Bengaluru,2020-10-04,2020,Series A,,Accel,,
+873,EchoCloud Pvt Ltd,SaaS,,Gurugram,2020-10-08,2020,Angel,120000.0,mumbai angels & Chiratae Ventures,,0.12
+874,NexaSocial,Consumer Internet,Ride Hailing,New Delhi,2020-10-10,2020,Series B,34000000.0,accel partners,,34.0
+875,DevaCart,E-Commerce,Fashion E-Commerce,New Delhi,2020-10-14,2020,Seed,,"accel partners, Blume Ventures",,
+876,BharatWallet,FinTech,Digital Payments,Noida,2020-10-16,2020,Angel,460000.0,"indian angel network, Blume Ventures",,0.46
+877,JugaadSoft,Technology,Artificial Intelligence,Bengaluru,2020-10-17,2020,Series C,,Sequoia Capital; Accel Partners; Steadview Capital,,
+878,IkonRoam,Travel,Hotel Booking,Kolkata,2020-10-21,2020,Seed,1100000.0,"Venture Catalysts , Accel Partners",,1.1
+879,EmberMed,Healthcare,Online Pharmacy,Hyderabad,2020-10-23,2020,Private Equity,36000000.0,Tiger Global Management,,36.0
+880,EchoConnect,Consumer Internet,Content Platform,Hyderabad,2020-10-24,2020,Seed,360000.0,Blume Ventures; Chiratae Ventures; indian angel network; Venture Catalysts,,0.36
+881,ZenKart,Unknown,Furniture E-Commerce,Unknown,2020-10-28,2020,Seed,1100000.0,"Indian Angel Network, Venture Catalysts",,1.1
+882,CobaltShop,E-Commerce,Grocery Delivery,Mumbai,2020-11-06,2020,Series B,23000000.0,"Tiger Global Management, Kalaari Capital",,23.0
+883,devachef,Food and Beverage,Cloud Kitchen,Mumbai,2020-11-06,2020,Series C,,"Tiger Global Management, softbank group, Sequoia Capital India",,
+884,GatiConnect,Consumer Internet,,Bengaluru,2020-11-09,2020,Series A,4500000.0,"Matrix Partners India,IDG Ventures India",,4.5
+885,GatiAI,Technology,Artificial Intelligence,Bengaluru,2020-11-12,2020,Seed,,Nexus Venture Partners; YCombinator,,
+886,GatiAI,Technology,Artificial Intelligence,Bengaluru,2020-11-12,2020,Seed,,Nexus Venture Partners; YCombinator,,
+887,QubitShop,E-Commerce,Furniture E-Commerce,Noida,2020-11-13,2020,Series C,52000000.0,Norwest Venture Partners,,52.0
+888,SuryaFin,FinTech,Online Lending,Mumbai,2020-11-14,2020,Series D,120000000.0,"Steadview Capital, Matrix Partners India",,120.0
+889,AmberHomes,Real Estate,Property Portal,Bengaluru,2020-11-15,2020,Seed,1000000.0,Indian Angel Network; Y Combinator; Kalaari Capital,,1.0
+890,WaveSocial,Consumer Internet,Ride Hailing,Bengaluru,2020-11-15,2020,Series B,,Bessemer Venture Partners,,
+891,VayuEats,FoodTech,Food Delivery,Hyderabad,2020-11-18,2020,Series B,,"Norwest Venture Partners , matrix partners india, Accel",,
+892,ZenCash,FinTech,,Ahmedabad,2020-11-24,2020,Series A,7700000.0,IDG Ventures India,,7.7
+893,EchoTiffin,Food & Beverage,Restaurant Tech,Mumbai,2020-11-29,2020,Series B,8300000.0,IDG Ventures India; Matrix Partners India,,8.3
+894,VayuDesk,Software as a Service,Marketing Automation,Pune,2020-11-29,2020,Series C,29000000.0,"Temasek , Bessemer Venture Partners, Lightspeed Venture Partners",,29.0
+895,HarmonyTrans,Logistics,,New Delhi,2020-12-02,2020,Seed,1500000.0,"Indian Angel Network, venture catalysts, 500 Startups",,1.5
+896,JugaadCart,E-Commerce,Fashion E-Commerce,Chennai,2020-12-03,2020,Series A,4400000.0,Lightspeed Venture Partners,,4.4
+897,KaveriFarm,Agritech,Agri Supply Chain,Bengaluru,2020-12-09,2020,Seed,710000.0,"sequoia capital, IAN, AngelList India",,0.71
+898,LumiClass,EdTech,K-12 Learning,Hyderabad,2020-12-09,2020,Series A,3700000.0,,,3.7
+899,BharatMart,E-Commerce,Furniture E-Commerce,Unknown,2020-12-16,2020,Series C,58000000.0,"SoftBank Group, ChrysCapital",,58.0
+900,DhanShop,E-Commerce,Furniture E-Commerce,Gurugram,2020-12-21,2020,Seed,760000.0,"Indian Angel Network, Venture Catalysts, accel partners",,0.76
+901,VistaLabs Private Limited,Technology,Cyber Security,Bengaluru,2020-12-24,2020,Series A,4300000.0,Matrix Partners India,,4.3
+902,SuryaPay,Unknown,InsurTech,Noida,2020-12-26,2020,Series A,4900000.0,Undisclosed Investors,Existing investors participated,4.9
